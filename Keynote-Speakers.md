@@ -2,7 +2,11 @@
 
 Wes McKinney is an American software developer and businessman. He was the CEO and founder of technology startup Datapad. He is the creator and "Benevolent Dictator for Life" (BDFL) of the open-source pandas package for data analysis in the Python programming language, and has also authored two versions of the reference book Python for Data Analysis. McKinney is one of the co-creators of the Apache Arrow project. He worked as a software engineer for Cloudera following their acquisition of Datapad in 2014.
 
+Community Votes: 1
+
 ## Victor Stinner
+
+Community Votes: 3
 
 ## Luciano Ramalho
 Luciano is the author of ["Fluent Python"](https://www.amazon.com/dp/1491946008). He is a principle
@@ -13,11 +17,17 @@ profiles:
 * [Twitter](https://twitter.com/ramalhoorg)
 * [Github](https://github.com/ramalho)
 
+Community Votes: 1
+
 ## David Beazley
+
+Community Votes: 5
 
 ## Adrian Holovaty
 
 Django Co-creator
+
+Community Votes: 1
 
 ## Roger Dingledine
 
@@ -30,6 +40,8 @@ list of awards](https://en.wikipedia.org/wiki/Roger_Dingledine#Awards_and_honors
 * [Tor directory](https://www.torproject.org/about/corepeople.html.en#arma)
 * [Twitter](https://twitter.com/rogerdingledine?lang=en)
 
+Community Votes: 2
+
 ## Kenneth Reitz
 
 Kenneth Reitz is the author of popular Python library "Requests".
@@ -37,6 +49,8 @@ Because of his contribution to Python and Open-source, he doesn't need
 further description.
 
 He keynoted in PyCon India 2013.
+
+Community Votes: 1
 
 ## Brett Cannon
 
@@ -46,9 +60,13 @@ profiles.
 * [Github](https://github.com/brettcannon)
 * [Twitter](https://twitter.com/brettsky?lang=en)
 
+Community Votes: 1
+
 ## Matthew Honnibal
 
 The founder of Explosion AI and the author of SpaCy.
+
+Community Votes: 1
 
 ## Martin Fowler
 
@@ -61,6 +79,8 @@ links to his profiles.
 * [Twitter](https://twitter.com/martinfowler)
 * [Wikipedia Page](https://en.wikipedia.org/wiki/Martin_Fowler_(software_engineer))
 
+Community Votes: 3
+
 ## Tim Graham
 
 Tim Graham is a full-time Django fellow working under [Django Software
@@ -68,6 +88,8 @@ Foundation](https://www.djangoproject.com/weblog/2015/mar/06/welcome-our-full-ti
 
 * [Github](https://github.com/timgraham)
 * [Twitter](https://twitter.com/timograham)
+
+Community Votes: 1
 
 ## Jennifer Helsby
 
@@ -78,11 +100,15 @@ Jennifer Helsby is a lead developer at [SecureDrop](https://freedom.press/people
 * [Twitter](https://twitter.com/redshiftzero)
 * [Website](https://redshiftzero.github.io/)
 
+Community Votes: 1
+
 ## Raymond Hettinger
 
 Awesome speaker and one of the greatest explainer of key python concepts.
 
 Note: He was the keynote speaker in 2011.
+
+Community Votes: 6
 
 ## Armin Ronacher
 
@@ -92,12 +118,16 @@ Below are a few links to his social network profiles:
 * [Github](https://github.com/mitsuhiko)
 * [Twitter](https://twitter.com/mitsuhiko)
 
+Community Votes: 1
+
 ## Mariatta Wijaya
 
 She's a Python Core Developer.
 
 1. https://mariatta.ca/
 2. https://twitter.com/mariatta
+
+Community Votes: 1
 
 ## Limor Fried
 
@@ -107,11 +137,15 @@ Founder of Adafruit Industries Supports Open Hardware. They ported Micropython i
 * https://www.ladyada.net/  - Personal Blog
 * https://github.com/ladyada - Github
 
+Community Votes: 3
+
 ## Naomi Ceder
 
 She is the chair of the Python Software Foundation ,  co-founder of the
 Trans Code, a super active PyLady, a great teacher (will be able to help
 during the sprints also) and above all a super amazing, helpful human being.
+
+Community Votes: 3
 
 ## Ines Montani
 
@@ -120,3 +154,5 @@ The other co-founder of Explosion AI and Core contributor to spaCy. She was a ke
 * Web: https://ines.io/
 * Github: https://github.com/ines
 * Twitter: https://twitter.com/_inesmontani
+
+Community Votes: 1
