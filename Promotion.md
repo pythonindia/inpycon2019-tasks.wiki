@@ -7,7 +7,7 @@ region has large no. of meetup groups, or there are private /
 restricted mailing lists you have access to (examples are mailing
 lists internal to colleges), a separate sub-region can be created.
 
-When a notification has to be sent out an issue will be created on the
+When a notification has to be sent out, an issue will be created on the
 issue tracker and all the owners will be tagged on the issue. Each
 owner should post the notification to their respective mailing lists
 and indicate that on the GitHub issue.
