@@ -43,7 +43,7 @@ mailing list.
 * Uttarakhand
 * West Bengal
  
-### Union Teritories
+### Union Territories
 
 * Andaman and Nicobar Islands
 * Chandigarh
