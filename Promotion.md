@@ -3,7 +3,7 @@
 The role of each owner, is to promote PyCon India 2019 in that
 region. This will invovle sending notification and announcements to
 local mailing lists, making announcements during meetups, etc. If the
-region has large no. of meetup groups, or there are private /
+region has a large no. of meetup groups, or there are private /
 restricted mailing lists you have access to (examples are mailing
 lists internal to colleges), a separate sub-region can be created.
 
@@ -29,6 +29,11 @@ You can add your region, using the following template:
      - Name, URL
      - Name, URL
 ``````
+
+Only add other meetup groups that will have good number of people with
+interest in Python (examples are GDG, coding clubs, etc.). Also ensure
+that you understand and adhere to the mailing list guidelines of each
+of the meetup groups.
 
 ### I would like to discuss with the organizers, what should I do?
 
