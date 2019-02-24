@@ -162,7 +162,7 @@ Community Votes: 1
 Devi is an independent software consultant and a
 trainer with an experience of more than 12 years in the industry. She
 has given couple of talks and a workshop at PyCon India before, which
-were very well received. She has done http://M.Tech  in Computational
+were very well received. She has done M.Tech  in Computational
 Science from IISc, before which she tried out teaching mathematics.
 
 She is a consistent and valuable part of Python India community. I
