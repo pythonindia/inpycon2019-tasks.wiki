@@ -131,8 +131,9 @@ Community Votes: 1
 
 ## Limor Fried
 
-Founder of Adafruit Industries Supports Open Hardware. They ported Micropython in the name of Circuit python for their boards
+Founder of Adafruit Industries. Supports Open Hardware. They ported Micropython in the name of Circuit python for their boards
 
+* https://www.youtube.com/watch?v=_6EReqtFR0Y - Meet the Makers: Limor Fried of Adafruit Industries
 * https://en.wikipedia.org/wiki/Limor_Fried  - Wiki
 * https://www.ladyada.net/  - Personal Blog
 * https://github.com/ladyada - Github
