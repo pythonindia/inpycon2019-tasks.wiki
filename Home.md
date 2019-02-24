@@ -1,3 +1,3 @@
 # PyCon India 2019 - Coordination Wiki
-* [[Keynote Speakers Selection]]
+* [[Keynote Speaker Selection]]
 * [[Promotion]]
