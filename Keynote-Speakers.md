@@ -131,7 +131,7 @@ Community Votes: 1
 
 ## Limor Fried
 
-Founder of Adafruit Industries. Supports Open Hardware. They ported Micropython in the name of Circuit python for their boards
+Limor Fried is an American electrical engineer and owner of the electronics hobbyist company Adafruit Industries. The company designs and resells open source electronic kits, components, and tools, mainly for the hobbyist market. CircuitPython is Adafruit's fork of MicroPython designed to simplify experimentation and education on low-cost microcontrollers. It makes it easier than ever to get prototyping by requiring no upfront desktop software downloads. With CircuitPython you can write clean and simple Python code to control hardware instead of having to use complex low-level languages like C or C++ (what Arduino uses for programming).
 
 * https://www.youtube.com/watch?v=_6EReqtFR0Y - Meet the Makers: Limor Fried of Adafruit Industries
 * https://en.wikipedia.org/wiki/Limor_Fried  - Wiki
