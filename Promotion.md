@@ -4,8 +4,9 @@ The role of each owner, is to promote PyCon India 2019 in that
 region. This will invovle sending notification and announcements to
 local mailing lists, making announcements during meetups, etc. If the
 region has a large no. of meetup groups, or there are private /
-restricted mailing lists you have access to (examples are mailing
-lists internal to colleges), a separate sub-region can be created.
+restricted mailing lists or notice boards you have access to 
+(examples are mailing lists / notice boards internal to colleges), a separate
+sub-region can be created.
 
 When a notification has to be sent out, an issue will be created on the
 issue tracker and all the owners will be tagged on the issue. Each
@@ -28,6 +29,8 @@ You can add your region, using the following template:
    * Other Meetup Groups:
      - Name, URL
      - Name, URL
+   * Notice Boards:
+     - College / Institution / Organization Name
 ``````
 
 Only add other meetup groups that will have good number of people with
