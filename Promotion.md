@@ -65,7 +65,7 @@ meetup group to his list, create a GitHub issue in this repository.
 ## Rajasthan
 
 ### Jaipur
-    * Owner: Shivank Gautam @shivank98
+  * Owner: Shivank Gautam @shivank98
   * Python User Groups:
     - PyJaipur: http://meetup.com/pyjaipur
   * Other Meetup Groups:
