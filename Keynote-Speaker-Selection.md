@@ -2,7 +2,7 @@
 
 Wes McKinney is an American software developer and businessman. He was the CEO and founder of technology startup Datapad. He is the creator and "Benevolent Dictator for Life" (BDFL) of the open-source pandas package for data analysis in the Python programming language, and has also authored two versions of the reference book Python for Data Analysis. McKinney is one of the co-creators of the Apache Arrow project. He worked as a software engineer for Cloudera following their acquisition of Datapad in 2014.
 
-Community Votes: 1
+Community Votes: 3
 
 ## Victor Stinner
 
@@ -127,7 +127,14 @@ She's a Python Core Developer.
 1. https://mariatta.ca/
 2. https://twitter.com/mariatta
 
-Community Votes: 1
+She received the PSF Community Service Award in Q3 2018. [1] She was the second female CPython Core developer, one of only 5 today. She has given a talk at PyCon about what being a CPython Core Developer means. [2]
+
+She has done a lot toward improving CPython's development workflow and making CPython development more accessible to first time contributors. She is also the author of PEP 581. She's a co-organizer of the PyLadies Vancouver Meetup and a co-chair of PyCascades.
+
+[1]: https://www.python.org/community/awards/psf-awards/#september-2018
+[2]: https://www.youtube.com/watch?v=hhj7eb6TrtI
+
+Community Votes: 4
 
 ## Limor Fried
 
@@ -138,7 +145,7 @@ Limor Fried is an American electrical engineer and owner of the electronics hobb
 * https://www.ladyada.net/  - Personal Blog
 * https://github.com/ladyada - Github
 
-Community Votes: 3
+Community Votes: 4
 
 ## Naomi Ceder
 
@@ -173,7 +180,7 @@ is giving courage to many of us, the women in our community. Now it is
 high time that I think we should appreciate her and let all the newbies
 and everyone be inspired.
 
-Community Votes: 3
+Community Votes: 5
 
 ## Sayan Chowdhury
 
@@ -196,4 +203,27 @@ Oh yeah, and I recently figured out he is quite an awesome artist too.
 
 Website: http://www.sayanchowdhury.com/
 
-Community Votes: 2
+Community Votes: 6
+
+## Mohammed Imran K R
+
+Imran runs E2E’s cloud computing operations and initiatives using his extensive experience in cloud computing, networking, and open-source software. During the initial stages of his career, he worked on Wireless Network protocols (IEEE 802.11) and he continued pursuing his interest in Wireless Network Protocols by researching and submitting his thesis in MS in Information and Communication (by Research). Imran has been an avid user and supporter of Open Source and has deployed FOSS solutions on different domains for leading organizations and educational institutions. At E2E Networks, he follows the same Open Source passion to help teams create innovative, creative, efficient, and reliable products and solutions.
+
+https://www.linkedin.com/in/mohamed-imran-k-r-b115157/
+https://www.e2enetworks.com/team/mohammed-imran/
+
+Community Votes: 1
+
+## AHUL VARMA
+ 
+He having good number (15+) of experience using python person and for many conferences key note speaker and on recent time he is one speaker AGILE DAY 2019. 
+
+https://www.linkedin.com/in/rahul-verma-india/
+
+Community Votes: 1
+
+## Christian Heimes
+
+(https://twitter.com/ChristianHeimes). He is Python core developer/PSF fellow, Security engineer and he works as principal software engineer at RedHat. I have attended his keynote last year, he spoke about security and python, it was quite good.
+
+Community Votes: 1
