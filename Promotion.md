@@ -1,11 +1,11 @@
 # Region-wise Owners
 
-The role of each owner, is to promote PyCon India 2019 in that
-region. This will invovle sending notification and announcements to
+The role of each owner is to promote PyCon India 2019 in that
+region. This will involve sending notification and announcements to
 local mailing lists, making announcements during meetups, etc. If the
 region has a large no. of meetup groups, or there are private /
 restricted mailing lists or notice boards you have access to 
-(examples are mailing lists / notice boards internal to colleges), a separate
+(examples are mailing lists/notice boards internal to colleges), a separate
 sub-region can be created.
 
 When a notification has to be sent out, an issue will be created on the
@@ -33,8 +33,8 @@ You can add your region, using the following template:
      - College / Institution / Organization Name
 ``````
 
-Only add other meetup groups that will have good number of people with
-interest in Python (examples are GDG, coding clubs, etc.). Also ensure
+Only add other meetup groups that will have a good number of people with
+interest in Python (examples are GDG, coding clubs, etc.). Also, ensure
 that you understand and adhere to the mailing list guidelines of each
 of the meetup groups.
 
@@ -61,3 +61,14 @@ meetup group to his list, create a GitHub issue in this repository.
     - Geek Night Chennai: https://www.meetup.com/Chennai-Geek-Night/
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
+
+## Rajasthan
+
+### Jaipur
+    * Owner: Shivank Gautam @shivank98
+  * Python User Groups:
+    - PyJaipur: http://meetup.com/pyjaipur
+  * Other Meetup Groups:
+    - GirlScript Meetup Group
+    - Docker Jaipur
+    - Facebook developer circle
