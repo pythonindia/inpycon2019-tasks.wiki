@@ -61,6 +61,7 @@ meetup group to his list, create a GitHub issue in this repository.
     - Geek Night Chennai: https://www.meetup.com/Chennai-Geek-Night/
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
+    - PyLadies: https://www.meetup.com/pyladieschennai/
 
 ## Rajasthan
 
