@@ -227,3 +227,21 @@ Community Votes: 1
 (https://twitter.com/ChristianHeimes). He is Python core developer/PSF fellow, Security engineer and he works as principal software engineer at RedHat. I have attended his keynote last year, he spoke about security and python, it was quite good.
 
 Community Votes: 1
+
+## Dustin Ingram
+
+He's a maintainer of PyPI, organizer for the PyTexas conference and a
+member of the Python Packaging Authority. He's given multiple talks
+related to Python and software development in general and would bring
+an interesting perspective IMO.
+
+Community Votes: 1
+
+## Thea Flowers
+
+She's the co-chair of PyCascades 2019 (with Mariatta), the lead
+maintainer of urllib3, the lead maintainer of packaging.python.org and
+a member of the Python Packaging Authority and Packaging Working
+Group.
+
+Community Votes: 1
