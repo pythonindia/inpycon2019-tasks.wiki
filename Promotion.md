@@ -1,7 +1,9 @@
+This page is a list of people who are participating in the promotion workgroup to promote PyCon India 2019 in local usergroups, meetup groups, companies, colleges and institutions across India.
+
 # Region-wise Owners
 
-The role of each owner is to promote PyCon India 2019 in that
-region. This will involve sending notification and announcements to
+The role of each owner is to promote PyCon India 2019 in a particular
+geographical region. This will involve sending notification and announcements to
 local mailing lists, making announcements during meetups, etc. If the
 region has a large no. of meetup groups, or there are private /
 restricted mailing lists or notice boards you have access to 
