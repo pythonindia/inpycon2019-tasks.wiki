@@ -25,7 +25,11 @@ Community Votes: 5
 
 ## Adrian Holovaty
 
-Django Co-creator
+Adrian Holovaty is an American web developer, journalist and entrepreneur from Chicago, Illinois, living in Amsterdam, the Netherlands. He is co-creator of the Django web framework and an advocate of "journalism via computer programming".
+His Profile & Social media link are below:
+* [LinkedIN](https://www.linkedin.com/in/adrianholovaty/)
+* [Twitter](https://twitter.com/adrianholovaty)
+* [Github](https://github.com/adrianholovaty)
 
 Community Votes: 1
 
