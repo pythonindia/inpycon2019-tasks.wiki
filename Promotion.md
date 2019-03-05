@@ -79,6 +79,17 @@ meetup group to his list, create a GitHub issue in this repository.
     - Fn+Geeks Chennai: https://www.meetup.com/geek-meetup-chennai/
     - XMonkeys360: https://www.meetup.com/XMonkeys360/
 
+#### Chennai
+
+   * Owner: Santhoshkumar Kotteeswaran @aaronstone007
+   * Python User Groups:
+     - Chennaipy: http://meetup.com/chennaipy
+     - BangPypers: https://www.meetup.com/BangPypers/
+   * Other Meetup Groups:
+     - ILUGC: http://meetup.com/ilugc
+     - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
+   * Notice Boards:
+     - Panimalar Institute of Technology / Wipro Technologies
 
 ## Rajasthan
 
