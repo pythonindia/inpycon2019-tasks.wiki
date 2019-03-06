@@ -59,13 +59,11 @@ meetup group to his list, create a GitHub issue in this repository.
 
   * Owner: Rengaraj @gnurenga
   * Python User Groups:
-    - Chennaipy: http://meetup.com/chennaipy
+    - PyLadies: https://www.meetup.com/pyladieschennai/
   * Other Meetup Groups:
-    - ILUGC: http://meetup.com/ilugc
     - Geek Night Chennai: https://www.meetup.com/Chennai-Geek-Night/
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
-    - PyLadies: https://www.meetup.com/pyladieschennai/
 
 ### Chennai
 
@@ -79,17 +77,26 @@ meetup group to his list, create a GitHub issue in this repository.
     - Fn+Geeks Chennai: https://www.meetup.com/geek-meetup-chennai/
     - XMonkeys360: https://www.meetup.com/XMonkeys360/
 
-#### Chennai
+### Chennai
 
    * Owner: Santhoshkumar Kotteeswaran @aaronstone007
    * Python User Groups:
      - Chennaipy: http://meetup.com/chennaipy
-     - BangPypers: https://www.meetup.com/BangPypers/
    * Other Meetup Groups:
      - ILUGC: http://meetup.com/ilugc
      - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
    * Notice Boards:
      - Panimalar Institute of Technology / Wipro Technologies
+
+## Karnataka
+
+### Bangalore
+
+   * Owner: Santhoshkumar Kotteeswaran @aaronstone007
+   * Python User Groups:
+     - BangPypers: https://www.meetup.com/BangPypers/
+   * Other Meetup Groups:
+     - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
 
 ## Rajasthan
 
