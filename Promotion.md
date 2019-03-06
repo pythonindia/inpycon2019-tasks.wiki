@@ -65,8 +65,6 @@ meetup group to his list, create a GitHub issue in this repository.
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
 
-### Chennai
-
   * Owner: Abhishek Mishra @abhishekmishragithub
   * Python User Groups:
     - Chennaipy: http://meetup.com/chennaipy
@@ -76,8 +74,6 @@ meetup group to his list, create a GitHub issue in this repository.
     - Microsoft Azure User Group: https://www.meetup.com/Chennai-Microsoft-Azure-User-Group/
     - Fn+Geeks Chennai: https://www.meetup.com/geek-meetup-chennai/
     - XMonkeys360: https://www.meetup.com/XMonkeys360/
-
-### Chennai
 
    * Owner: Santhoshkumar Kotteeswaran @aaronstone007
    * Python User Groups:
