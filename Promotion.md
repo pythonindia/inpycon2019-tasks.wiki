@@ -132,6 +132,16 @@ meetup group to his list, create a GitHub issue in this repository.
    * Other Meetup Groups:
      - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
 
+## Telangana
+
+### Hyderabad
+
+   * Owner: TBD Name TBD GitHub ID
+   * Python User Groups:
+     - HydPy: https://www.meetup.com/hydpy/
+   * Other Meetup Groups:
+     - TBD
+
 ## Rajasthan
 
 ### Jaipur
