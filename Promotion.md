@@ -142,6 +142,8 @@ meetup group to his list, create a GitHub issue in this repository.
    * Other Meetup Groups:
      - TBD
 
+## Kerala
+
 ## Rajasthan
 
 ### Jaipur
