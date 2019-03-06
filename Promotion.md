@@ -88,6 +88,44 @@ meetup group to his list, create a GitHub issue in this repository.
    * Notice Boards:
      - Panimalar Institute of Technology / Wipro Technologies
 
+### Chennai - IITM
+
+   * Owner: TBD
+
+### Chennai - IMSc
+
+   * Owner: TBD
+
+### Chennai Mathematical Institute
+
+   * Owner: TBD
+
+### Trichy - NITT
+
+   * Owner: TBD
+
+### Coimbatore
+
+   * Owner: TBD Name, TBD GitHub ID
+   * Python User Groups:
+     - KovaiPy http://meetup.com/kovaipy
+   * Other Meetup Groups:
+     - TBD
+
+### Pondicherry
+
+   * Owner: TBD Name, TBD GitHub ID
+   * Other Meetup Groups:
+     - Puduvailug puduvalug@freelists.org
+
+### Vellore - VIT
+
+   * Owner: TBD
+
+### Kanchipuram - IIITDM
+
+   * Owner: TBD
+
 ## Karnataka
 
 ### Bangalore
