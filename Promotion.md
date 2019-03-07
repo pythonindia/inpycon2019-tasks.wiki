@@ -24,7 +24,7 @@ You can add your region, using the following template:
 ``````
 #### Region Name
 
-   * Owner: Your Name, GitHub ID
+   * Owner: **Your Name, GitHub ID**
    * Python User Groups:
      - Name, URL
      - Name, URL
@@ -57,7 +57,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai
 
-  * Owner: Rengaraj @gnurenga
+  * Owner: **Rengaraj @gnurenga**
   * Python User Groups:
     - PyLadies: https://www.meetup.com/pyladieschennai/
   * Other Meetup Groups:
@@ -65,7 +65,7 @@ meetup group to his list, create a GitHub issue in this repository.
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
 
-  * Owner: Abhishek Mishra @abhishekmishragithub
+  * Owner: **Abhishek Mishra @abhishekmishragithub**
   * Python User Groups:
     - Chennaipy: http://meetup.com/chennaipy
   * Other Meetup Groups:
@@ -75,7 +75,7 @@ meetup group to his list, create a GitHub issue in this repository.
     - Fn+Geeks Chennai: https://www.meetup.com/geek-meetup-chennai/
     - XMonkeys360: https://www.meetup.com/XMonkeys360/
 
-   * Owner: Santhoshkumar Kotteeswaran @aaronstone007
+   * Owner: **Santhoshkumar Kotteeswaran @aaronstone007**
    * Python User Groups:
      - Chennaipy: http://meetup.com/chennaipy
    * Other Meetup Groups:
@@ -86,23 +86,23 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai - IITM
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ### Chennai - IMSc
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ### Chennai Mathematical Institute
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ### Trichy - NITT
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ### Coimbatore
 
-   * Owner: TBD Name, TBD GitHub ID
+   * Owner: **TBD Name, TBD GitHub ID**
    * Python User Groups:
      - KovaiPy http://meetup.com/kovaipy
    * Other Meetup Groups:
@@ -110,23 +110,23 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Pondicherry
 
-   * Owner: TBD Name, TBD GitHub ID
+   * Owner: **TBD Name, TBD GitHub ID**
    * Other Meetup Groups:
      - Puduvailug puduvalug@freelists.org
 
 ### Vellore - VIT
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ### Kanchipuram - IIITDM
 
-   * Owner: TBD
+   * Owner: **TBD**
 
 ## Karnataka
 
 ### Bangalore
 
-   * Owner: Santhoshkumar Kotteeswaran @aaronstone007
+   * Owner: **Santhoshkumar Kotteeswaran @aaronstone007**
    * Python User Groups:
      - BangPypers: https://www.meetup.com/BangPypers/
    * Other Meetup Groups:
@@ -136,7 +136,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Hyderabad
 
-   * Owner: TBD Name TBD GitHub ID
+   * Owner: **TBD Name TBD GitHub ID**
    * Python User Groups:
      - HydPy: https://www.meetup.com/hydpy/
    * Other Meetup Groups:
@@ -147,7 +147,7 @@ meetup group to his list, create a GitHub issue in this repository.
 ## Rajasthan
 
 ### Jaipur
-  * Owner: Shivank Gautam @shivank98
+  * Owner: **Shivank Gautam @shivank98**
   * Python User Groups:
     - PyJaipur: http://meetup.com/pyjaipur
   * Other Meetup Groups:
