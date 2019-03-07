@@ -96,6 +96,18 @@ meetup group to his list, create a GitHub issue in this repository.
 
    * Owner: **TBD**
 
+### Chennai - MIT
+
+   * Owner: **TBD**
+
+### Chennai - CEG
+
+   * Owner: **TBD**
+
+### Chennai - SRM
+
+   * Owner: **TBD**
+
 ### Trichy - NITT
 
    * Owner: **TBD**
@@ -112,7 +124,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
    * Owner: **TBD Name, TBD GitHub ID**
    * Other Meetup Groups:
-     - Puduvailug puduvalug@freelists.org
+     - Puduvailug puduvailug@freelists.org
 
 ### Vellore - VIT
 
