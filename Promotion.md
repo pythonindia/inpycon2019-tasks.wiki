@@ -128,7 +128,11 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Vellore - VIT
 
-   * Owner: **TBD**
+   * Owner: **S. Dhanya Abhirami @Dhanya-Abhirami**
+   * Other Meetup Groups:
+     - ACM VIT Chapter : https://acmvit.in/
+   * Notice Boards:
+     - Vellore Institute of Technology
 
 ### Kanchipuram - IIITDM
 
