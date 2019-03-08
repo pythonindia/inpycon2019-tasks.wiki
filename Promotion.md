@@ -110,7 +110,11 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Trichy - NITT
 
-   * Owner: **TBD**
+   * Owner: **Tanvi Kumar @TanviKumar**
+   * Other Meetup Groups:
+     - DELTA FORCE NIT-T : https://delta.nitt.edu/
+   * Notice Boards:
+     - National Institute of Technology, Tiruchirapalli
 
 ### Coimbatore
 
