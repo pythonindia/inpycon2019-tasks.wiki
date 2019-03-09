@@ -96,7 +96,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
    * Owner: **TBD**
 
-### Chennai - MIT
+### Chennai - MIT & AU-KBC
 
    * Owner: **TBD**
 
@@ -105,6 +105,22 @@ meetup group to his list, create a GitHub issue in this repository.
    * Owner: **TBD**
 
 ### Chennai - SRM
+
+   * Owner: **TBD**
+
+### Chennai - SSN
+
+   * Owner: **TBD**
+
+### Chennai - Jaya Engineering College
+
+   * Owner: **TBD**
+
+### Chennai - Raja Lakshmi Engineering College
+
+   * Owner: **TBD**
+
+### Chennai - RMK Engineering College
 
    * Owner: **TBD**
 
