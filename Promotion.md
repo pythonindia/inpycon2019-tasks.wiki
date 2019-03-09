@@ -124,6 +124,10 @@ meetup group to his list, create a GitHub issue in this repository.
 
    * Owner: **TBD**
 
+### Chennai - CDAC
+
+   * Owner: **TBD**
+
 ### Trichy - NITT
 
    * Owner: **Tanvi Kumar @TanviKumar**
