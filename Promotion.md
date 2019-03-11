@@ -195,4 +195,4 @@ meetup group to his list, create a GitHub issue in this repository.
     - Docker Jaipur
     - Facebook developer circle
 
-  *Owner: **Raghavendra  @vrsthe1**
+  * Owner: **Raghavendra  @vrsthe1**
