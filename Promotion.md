@@ -110,7 +110,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai - SSN
 
-   * Owner: [Vishal Gupta](https://github.com/py-ranoid)
+   * Owner: Vishal Gupta [@py-ranoid](https://github.com/py-ranoid)
 
 ### Chennai - Jaya Engineering College
 
