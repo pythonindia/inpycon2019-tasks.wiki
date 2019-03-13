@@ -110,7 +110,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai - SSN
 
-   * Owner: **TBD**
+   * Owner: Vishal Gupta
 
 ### Chennai - Jaya Engineering College
 
