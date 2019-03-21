@@ -106,7 +106,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai - SRM
 
-   * Owner: **TBD**
+   * Owner: Niharika Krishnan @niharikakrishnan
 
 ### Chennai - SSN
 
