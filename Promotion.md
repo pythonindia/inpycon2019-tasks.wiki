@@ -106,11 +106,11 @@ meetup group to his list, create a GitHub issue in this repository.
 
 ### Chennai - SRM
 
-   * Owner: ** Niharika Krishnan [@niharikakrishnan](https://github.com/niharikakrishnan)
+   * Owner: **Niharika Krishnan [@niharikakrishnan](https://github.com/niharikakrishnan)**
 
 ### Chennai - SSN
 
-   * Owner: Vishal Gupta [@py-ranoid](https://github.com/py-ranoid)
+   * Owner: **Vishal Gupta [@py-ranoid](https://github.com/py-ranoid)**
 
 ### Chennai - Jaya Engineering College
 
