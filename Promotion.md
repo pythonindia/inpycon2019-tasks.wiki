@@ -65,7 +65,7 @@ meetup group to his list, create a GitHub issue in this repository.
     - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
     - IoT Geeks: https://www.meetup.com/iotgeeks/
 
-  * Owner: **Abhishek Mishra @abhishekmishragithub**
+  * Owner: **Abhishek Mishra [@abhishekmishragithub](https://github.com/abhishekmishragithub)**
   * Python User Groups:
     - Chennaipy: http://meetup.com/chennaipy
   * Other Meetup Groups:
