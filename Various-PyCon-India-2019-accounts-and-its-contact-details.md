@@ -17,4 +17,16 @@
     Email Id: sakthirengaraj@gmail
     contact2: Vijaykumar
     Email Id: vijaykumar@bravegnu.org
+
+- Github:
+    contact1: <name>
+    Email Id: <id>
+
+- Web page hosted server:
+    contact1: <name>
+    Email Id: <Id>
+
+- CFP Admin user access:
+    contact1: <name>
+    Email Id: <id>
 ```
