@@ -23,8 +23,8 @@
     Email Id: <id>
 
 - Web page hosted server:
-    contact1: <name>
-    Email Id: <Id>
+    contact1: Sivasubramanyam A
+    Email Id: sivasubramanyama@gmail.com
 
 - CFP Admin user access:
     contact1: <name>
