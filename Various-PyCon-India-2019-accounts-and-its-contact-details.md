@@ -1,4 +1,4 @@
-## Contact details various web platform used during 2019 PyCon India 
+## Contact details of various web platform used during 2019 PyCon India 
 ```
 - Facebook:
     contact1: Rengaraj
