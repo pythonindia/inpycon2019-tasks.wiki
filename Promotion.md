@@ -22,17 +22,7 @@ and indicate that on the GitHub issue.
 You can add your region, using the following template:
 
 ``````
-#### Region Name
-
-   * Owner: **Your Name, GitHub ID**
-   * Python User Groups:
-     - Name, URL
-     - Name, URL
-   * Other Meetup Groups:
-     - Name, URL
-     - Name, URL
-   * Notice Boards:
-     - College / Institution / Organization Name
+| Your Name | GitHub ID | Region | Group / Institution | URL |
 ``````
 
 Only add other meetup groups that will have a good number of people with
@@ -54,145 +44,42 @@ meetup group to his list, create a GitHub issue in this repository.
 # Regions and Owners
 
 ## Tamil Nadu
-
-### Chennai
-
-  * Owner: **Rengaraj @gnurenga**
-  * Python User Groups:
-    - PyLadies: https://www.meetup.com/pyladieschennai/
-  * Other Meetup Groups:
-    - Geek Night Chennai: https://www.meetup.com/Chennai-Geek-Night/
-    - Chennai Geeks: https://www.meetup.com/ChennaiGeeks/
-    - IoT Geeks: https://www.meetup.com/iotgeeks/
-
-  * Owner: **Abhishek Mishra [@abhishekmishragithub](https://github.com/abhishekmishragithub)**
-  * Python User Groups:
-    - Chennaipy: http://meetup.com/chennaipy
-  * Other Meetup Groups:
-    - GDG Chennai: http://meetup.com/GDGChennai
-    - Google Cloud Developer Community (GCDC) Chennai: https://www.meetup.com/GcdcChennai/
-    - Microsoft Azure User Group: https://www.meetup.com/Chennai-Microsoft-Azure-User-Group/
-    - Fn+Geeks Chennai: https://www.meetup.com/geek-meetup-chennai/
-    - XMonkeys360: https://www.meetup.com/XMonkeys360/
-
-   * Owner: **Santhoshkumar Kotteeswaran @aaronstone007**
-   * Python User Groups:
-     - Chennaipy: http://meetup.com/chennaipy
-   * Other Meetup Groups:
-     - ILUGC: http://meetup.com/ilugc
-     - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
-   * Notice Boards:
-     - Panimalar Institute of Technology / Wipro Technologies
-
-### Chennai - IITM
-
-   * Owner: **TBD**
-
-### Chennai - IMSc
-
-   * Owner: **TBD**
-
-### Chennai Mathematical Institute
-
-   * Owner: **TBD**
-
-### Chennai - MIT & AU-KBC
-
-   * Owner: **TBD**
-
-### Chennai - CEG
-
-   * Owner: **TBD**
-
-### Chennai - SRM
-
-   * Owner: **Niharika Krishnan [@niharikakrishnan](https://github.com/niharikakrishnan)**
-
-### Chennai - SSN
-
-   * Owner: **Vishal Gupta [@py-ranoid](https://github.com/py-ranoid)**
-
-### Chennai - Jaya Engineering College
-
-   * Owner: **TBD**
-
-### Chennai - Raja Lakshmi Engineering College
-
-   * Owner: **TBD**
-
-### Chennai - RMK Engineering College
-
-   * Owner: **TBD**
-
-### Chennai - CDAC
-
-   * Owner: **TBD**
-
-### Trichy - NITT
-
-   * Owner: **Tanvi Kumar @TanviKumar**
-   * Other Meetup Groups:
-     - DELTA FORCE NIT-T : https://delta.nitt.edu/
-   * Notice Boards:
-     - National Institute of Technology, Tiruchirapalli
-
-### Coimbatore
-
-   * Owner: **TBD Name, TBD GitHub ID**
-   * Python User Groups:
-     - KovaiPy http://meetup.com/kovaipy
-   * Other Meetup Groups:
-     - TBD
-
-### Pondicherry
-
-   * Owner: **TBD Name, TBD GitHub ID**
-   * Other Meetup Groups:
-     - Puduvailug puduvailug@freelists.org
-
-### Vellore - VIT
-
-   * Owner: **S. Dhanya Abhirami @Dhanya-Abhirami**
-   * Other Meetup Groups:
-     - ACM VIT Chapter : https://acmvit.in/
-   * Notice Boards:
-     - Vellore Institute of Technology
-
-### Kanchipuram - IIITDM
-
-   * Owner: **TBD**
-
-## Karnataka
-
-### Bangalore
-
-   * Owner: **Santhoshkumar Kotteeswaran @aaronstone007**
-   * Python User Groups:
-     - BangPypers: https://www.meetup.com/BangPypers/
-   * Other Meetup Groups:
-     - Google Cloud Developer Community - Bangalore: https://www.meetup.com/gcdcblr/
-
-## Telangana
-
-### Hyderabad
-
-   * Owner: **TBD Name TBD GitHub ID**
-   * Python User Groups:
-     - HydPy: https://www.meetup.com/hydpy/
-   * Other Meetup Groups:
-     - TBD
-
-## Kerala
-
-## Rajasthan
-
-### Jaipur
-  * Owner: **Shivank Gautam @shivank98**
-  * Python User Groups:
-    - PyJaipur: http://meetup.com/pyjaipur
-  * Other Meetup Groups:
-    - GirlScript Meetup Group
-    - Docker Jaipur
-    - Facebook developer circle
-
-  * Owner: **Raghavendra  @vrsthe1**
+| Owner          | GitHub ID    | Region   | Group / Institution | URL |
+| -------------- | ------------ | -------- | ------------------- | --- |
+| Rengaraj     	 | @gnurenga    | Chennai	 | PyLadies	       | https://meetup.com/pyladieschennai |
+| Rengaraj     	 | @gnurenga    | Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
+| Rengaraj     	 | @gnurenga    | Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| GDG Chennai	       | https://meetup.com/GDGChennai |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| GCDC	Chennai	       | https://meetup.com/GcdcChennai |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| Microsoft Azure User Group| https://meetup.com/Chennai-Microsoft-Azure-User-Group |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| Fn+Geeks Chennai    | https://www.meetup.com/geek-meetup-chennai |
+| Abhishek Mishra| @abhisekmishragithub | Chennai| XMonkeys360	       | https://www.meetup.com/XMonkeys360 |
+| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai | ILUGC	       | http://meetup.com/ilugc |
+| Santhoshkumar Kotteeswaran | @aaronstone007 | Bengaluru | GCDC Bangalore | https://www.meetup.com/gcdcblr |
+x| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai   | Panimalar Institute of Technology | - |
+| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai   | Wipro Technologies | - |
+| TBD			     | TBD	      | Chennai	  | IITM | - |
+| TBD			     | TBD	      | Chennai	  | IMSc | - |
+| TBD			     | TBD	      | Chennai	  | CMI  | - |
+| TBD			     | TBD	      | Chennai	  | MIT  | - |
+| TBD			     | TBD	      | Chennai   | AU-KBC | - |
+| Niharika Krishnan	     | @niharikakrishnan | Chennai | SRM   | - |
+| Vishal Gupta		     | @py-ranoid	 | Chennai | SSN   | - |
+| TBD	 		     | TBD		 | Chennai | Jaya Engineering College | - |
+| TBD			     | TBD		 | Chennai | Raja Lakshmi Engineering College | - |
+| TBD			     | TBD		 | Chennai | RMK Engineering College | - |
+| TBD			     | TBD		 | Chennai | CDAC | - |
+| Tanvi Kumar		     | @TanviKumar	 | Trichy  | NITT | - |
+| Tanvi Kumar		     | @TanviKumar	 | Trichy  | NITT, Delta Force | https://delta.nitt.edu |
+| TBD			     | TBD		 | Coimbatore | Kovaipy | https://meetup.com/kovaipy | 
+| TBD			     | TBD		 | Pondicherry | Puduvailug | puduvailug@freelists.org |
+| Dhanya Abhirami	     | @Dhanya-Abhirami	 | Vellore     | VIT	    | - |
+| Dhanya Abhirami	     | @Dhanya-Abhirami  | Vellore     | ACM VIT Chapter | https://acmvit.in |
+| TBD	 		     | TBD		 | Kanchipuram | IIITDM     | - |
+| Santhoshkumar Kotteeswaran | @aaronstone007	 | Bengaluru   | BangPypers | https://meetup.com/BangPypers |
+| TBD			     | TBD		 | Hyderabad   | HydPy	    | https://www.meetup.com/hydpy |
+| Shivank Gautam	     | @shivank98	 | Jaipur      | PyJaipur   | http://meetup.com/pyjaipur |
+| Shivank Gautam	     | @shivank98	 | Jaipur      | GirlScript Meetup Group | - |
+| Shivank Gautam	     | @shivank98	 | Jaipur      | Docker Jaipur | - |
+| Shivank Gautam	     | @shivank98	 | Jaipur      | Facebook Developer Circle | - |
