@@ -22,7 +22,7 @@ and indicate that on the GitHub issue.
 You can add your region, using the following template:
 
 ``````
-| Your Name | GitHub ID | Region | Group / Institution | URL |
+| Your Name GitHub ID | Region | Group / Institution | URL |
 ``````
 
 Only add other meetup groups that will have a good number of people with
@@ -43,43 +43,42 @@ meetup group to his list, create a GitHub issue in this repository.
 
 # Regions and Owners
 
-## Tamil Nadu
-| Owner          | GitHub ID    | Region   | Group / Institution | URL |
-| -------------- | ------------ | -------- | ------------------- | --- |
-| Rengaraj     	 | @gnurenga    | Chennai	 | PyLadies	       | https://meetup.com/pyladieschennai |
-| Rengaraj     	 | @gnurenga    | Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
-| Rengaraj     	 | @gnurenga    | Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| GDG Chennai	       | https://meetup.com/GDGChennai |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| GCDC	Chennai	       | https://meetup.com/GcdcChennai |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| Microsoft Azure User Group| https://meetup.com/Chennai-Microsoft-Azure-User-Group |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| Fn+Geeks Chennai    | https://www.meetup.com/geek-meetup-chennai |
-| Abhishek Mishra| @abhisekmishragithub | Chennai| XMonkeys360	       | https://www.meetup.com/XMonkeys360 |
-| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai | ILUGC	       | http://meetup.com/ilugc |
-| Santhoshkumar Kotteeswaran | @aaronstone007 | Bengaluru | GCDC Bangalore | https://www.meetup.com/gcdcblr |
-x| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai   | Panimalar Institute of Technology | - |
-| Santhoshkumar Kotteeswaran | @aaronstone007 | Chennai   | Wipro Technologies | - |
-| TBD			     | TBD	      | Chennai	  | IITM | - |
-| TBD			     | TBD	      | Chennai	  | IMSc | - |
-| TBD			     | TBD	      | Chennai	  | CMI  | - |
-| TBD			     | TBD	      | Chennai	  | MIT  | - |
-| TBD			     | TBD	      | Chennai   | AU-KBC | - |
-| Niharika Krishnan	     | @niharikakrishnan | Chennai | SRM   | - |
-| Vishal Gupta		     | @py-ranoid	 | Chennai | SSN   | - |
-| TBD	 		     | TBD		 | Chennai | Jaya Engineering College | - |
-| TBD			     | TBD		 | Chennai | Raja Lakshmi Engineering College | - |
-| TBD			     | TBD		 | Chennai | RMK Engineering College | - |
-| TBD			     | TBD		 | Chennai | CDAC | - |
-| Tanvi Kumar		     | @TanviKumar	 | Trichy  | NITT | - |
-| Tanvi Kumar		     | @TanviKumar	 | Trichy  | NITT, Delta Force | https://delta.nitt.edu |
-| TBD			     | TBD		 | Coimbatore | Kovaipy | https://meetup.com/kovaipy | 
-| TBD			     | TBD		 | Pondicherry | Puduvailug | puduvailug@freelists.org |
-| Dhanya Abhirami	     | @Dhanya-Abhirami	 | Vellore     | VIT	    | - |
-| Dhanya Abhirami	     | @Dhanya-Abhirami  | Vellore     | ACM VIT Chapter | https://acmvit.in |
-| TBD	 		     | TBD		 | Kanchipuram | IIITDM     | - |
-| Santhoshkumar Kotteeswaran | @aaronstone007	 | Bengaluru   | BangPypers | https://meetup.com/BangPypers |
-| TBD			     | TBD		 | Hyderabad   | HydPy	    | https://www.meetup.com/hydpy |
-| Shivank Gautam	     | @shivank98	 | Jaipur      | PyJaipur   | http://meetup.com/pyjaipur |
-| Shivank Gautam	     | @shivank98	 | Jaipur      | GirlScript Meetup Group | - |
-| Shivank Gautam	     | @shivank98	 | Jaipur      | Docker Jaipur | - |
-| Shivank Gautam	     | @shivank98	 | Jaipur      | Facebook Developer Circle | - |
+| Owner                         | Region   | Group / Institution | URL |
+| ----------------------------- | -------- | ------------------- | --- |
+| Rengaraj @gnurenga    	| Chennai	 | PyLadies	       | https://meetup.com/pyladieschennai |
+| Rengaraj @gnurenga    	| Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
+| Rengaraj @gnurenga    	| Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
+| Abhishek Mishra @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
+| Abhishek Mishra @abhisekmishragithub | Chennai| GDG Chennai	       | https://meetup.com/GDGChennai |
+| Abhishek Mishra @abhisekmishragithub | Chennai| GCDC	Chennai	       | https://meetup.com/GcdcChennai |
+| Abhishek Mishra @abhisekmishragithub | Chennai| Microsoft Azure User Group| https://meetup.com/Chennai-Microsoft-Azure-User-Group |
+| Abhishek Mishra @abhisekmishragithub | Chennai| Fn+Geeks Chennai    | https://www.meetup.com/geek-meetup-chennai |
+| Abhishek Mishra @abhisekmishragithub | Chennai| XMonkeys360	       | https://www.meetup.com/XMonkeys360 |
+| Santhoshkumar Kotteeswaran @aaronstone007 | Chennai | ILUGC	       | http://meetup.com/ilugc |
+| Santhoshkumar Kotteeswaran @aaronstone007 | Bengaluru | GCDC Bangalore | https://www.meetup.com/gcdcblr |
+| Santhoshkumar Kotteeswaran @aaronstone007 | Chennai   | Panimalar Institute of Technology | - |
+| Santhoshkumar Kotteeswaran @aaronstone007 | Chennai   | Wipro Technologies | - |
+| TBD 			        | Chennai	  | IITM | - |
+| TBD 				| Chennai	  | IMSc | - |
+| TBD 				| Chennai	  | CMI  | - |
+| TBD 				| Chennai	  | MIT  | - |
+| TBD 				| Chennai   | AU-KBC | - |
+| Niharika Krishnan @niharikakrishnan | Chennai | SRM   | - |
+| Vishal Gupta @py-ranoid	| Chennai | SSN   | - |
+| TBD 	       			| Chennai | Jaya Engineering College | - |
+| TBD 				| Chennai | Raja Lakshmi Engineering College | - |
+| TBD 				| Chennai | RMK Engineering College | - |
+| TBD 				| Chennai | CDAC | - |
+| Tanvi Kumar @TanviKumar	| Trichy  | NITT | - |
+| Tanvi Kumar @TanviKumar	| Trichy  | NITT, Delta Force | https://delta.nitt.edu |
+| TBD 	      			| Coimbatore | Kovaipy | https://meetup.com/kovaipy | 
+| TBD 				| Pondicherry | Puduvailug | puduvailug@freelists.org |
+| Dhanya Abhirami @Dhanya-Abhirami | Vellore     | VIT	    | - |
+| Dhanya Abhirami @Dhanya-Abhirami | Vellore     | ACM VIT Chapter | https://acmvit.in |
+| TBD 	 	  		| Kanchipuram | IIITDM     | - |
+| Santhoshkumar Kotteeswaran @aaronstone007 | Bengaluru   | BangPypers | https://meetup.com/BangPypers |
+| TBD  			        | Hyderabad   | HydPy	    | https://www.meetup.com/hydpy |
+| Shivank Gautam @shivank98	| Jaipur      | PyJaipur   | http://meetup.com/pyjaipur |
+| Shivank Gautam @shivank98	| Jaipur      | GirlScript Meetup Group | - |
+| Shivank Gautam @shivank98	| Jaipur      | Docker Jaipur | - |
+| Shivank Gautam @shivank98	| Jaipur      | Facebook Developer Circle | - |
