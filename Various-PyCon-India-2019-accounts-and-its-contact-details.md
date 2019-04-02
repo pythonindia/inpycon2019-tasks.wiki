@@ -19,8 +19,8 @@
     Email Id: vijaykumar@bravegnu.org
 
 - Github:
-    contact1: <name>
-    Email Id: <id>
+    contact1: Vijaykumar
+    Email Id: vijaykumar@bravegnu.org
 
 - Web page hosted server:
     contact1: Sivasubramanyam A
