@@ -28,5 +28,7 @@
 
 - CFP Portal access:
     contact1: Abhishek 
-    Email Id: zerothabhishek@gmail.com 
+    Email Id: zerothabhishek@gmail.com
+    contact2: Naren
+    Email Id: narenravi92@gmail.com
 ```
