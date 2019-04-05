@@ -26,7 +26,7 @@
     contact1: Sivasubramanyam A
     Email Id: sivasubramanyama@gmail.com
 
-- CFP Admin user access:
-    contact1: <name>
-    Email Id: <id>
+- CFP Portal access:
+    contact1: Abhishek 
+    Email Id: zerothabhishek@gmail.com 
 ```
