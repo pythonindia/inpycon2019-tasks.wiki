@@ -53,6 +53,7 @@ meetup group to his list, create a GitHub issue in this repository.
 | Abhishek Mishra @abhisekmishragithub | Chennai| GCDC	Chennai	       | https://meetup.com/GcdcChennai |
 | Abhishek Mishra @abhisekmishragithub | Chennai| Microsoft Azure User Group| https://meetup.com/Chennai-Microsoft-Azure-User-Group |
 | Abhishek Mishra @abhisekmishragithub | Chennai| Fn+Geeks Chennai    | https://www.meetup.com/geek-meetup-chennai |
+| Abhishek Mishra @abhisekmishragithub | Mumbai| ILUG-BOM    | http://www.ilug-bom.org.in/ |
 | Abhishek Mishra @abhisekmishragithub | Chennai| XMonkeys360	       | https://www.meetup.com/XMonkeys360 |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Chennai | ILUGC	       | http://meetup.com/ilugc |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Bengaluru | GCDC Bangalore | https://www.meetup.com/gcdcblr |
