@@ -60,7 +60,7 @@ meetup group to his list, create a GitHub issue in this repository.
 | Santhoshkumar Kotteeswaran @aaronstone007 | Chennai   | Panimalar Institute of Technology | - |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Chennai   | Wipro Technologies | - |
 | TBD 			        | Chennai	  | IITM | - |
-| TBD 				| Chennai	  | IMSc | - |
+| Vivekananth			| Chennai	  | IMSc | - |
 | TBD 				| Chennai	  | CMI  | - |
 | TBD 				| Chennai	  | MIT  | - |
 | TBD 				| Chennai   | AU-KBC | - |
