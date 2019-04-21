@@ -249,3 +249,27 @@ a member of the Python Packaging Authority and Packaging Working
 Group.
 
 Community Votes: 1
+
+## Amritanshu Prasad
+
+He did contribution to Mathematical Tool called sage which uses python.
+A mathematician using python in Teaching. It is good to have people like him
+giving keynote.
+
+Website: https://www.imsc.res.in/~amri/
+
+Community Votes: 1
+
+## Anand Babu Periasamy
+
+Anand Babu Periasamy https://www.linkedin.com/in/abperiasamy/ is the creator of GlusterFS and MinIO. He is an ardent supporter of "Free" Software, and he is an early contributor to the GNU project. His current work, MinIO, is built around Go, but he is a polyglot, and his all round perspective about programming languages will be a great addition to the conference. He will also be a great inspiration to the participants, in terms of building businesses around free and open source software. 
+
+Community Votes: 2
+
+## Prabhu Ramchandran
+
+He has been instrumental in organizing SciPy India for about 10 years now, I think having him as a speaker would be a good idea. In addition to his credentials, he'd also be a great addition since the international speakers are not from academia. I've met him in person had extremely positive interactions with him.
+
+Website: https://www.aero.iitb.ac.in/~prabhu/
+
+Community Votes: 2
