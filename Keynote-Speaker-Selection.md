@@ -262,7 +262,7 @@ Community Votes: 1
 
 ## Anand Babu Periasamy
 
-Anand Babu Periasamy is the creator of GlusterFS (Gluster the company behind it, was bought by RedHat) and MinIO. He is an ardent supporter of "Free" Software, and he is an early contributor to the GNU project. His current work, MinIO, is built around Go, but he is a polyglot, and his all round perspective about programming languages and will be a great addition to the conference. He will also be a great inspiration to the participants, in terms of building businesses around free and open source software. 
+Anand Babu Periasamy is the creator of GlusterFS (Gluster the company behind it, was acquired by RedHat) and MinIO. He is an ardent supporter of "Free" Software, and he is an early contributor to the GNU project. His current work, MinIO, is built around Go, but he is a polyglot, and his all round perspective about programming languages and will be a great addition to the conference. He will also be a great inspiration to the participants, in terms of building businesses around free and open source software. 
 
   * LinkedIn: https://www.linkedin.com/in/abperiasamy/
   * YourStory: https://yourstory.com/2016/02/ab-periasamy/
