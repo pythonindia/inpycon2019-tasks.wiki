@@ -45,7 +45,7 @@ meetup group to his list, create a GitHub issue in this repository.
 
 | Owner                         | Region   | Group / Institution | URL |
 | ----------------------------- | -------- | ------------------- | --- |
-| Rengaraj @gnurenga    	| Chennai	 | PyLadies	       | https://meetup.com/pyladieschennai |
+| Rengaraj @gnurenga    	| Chennai	 | PyLadies - Chennai  | https://meetup.com/pyladieschennai |
 | Rengaraj @gnurenga    	| Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
 | Rengaraj @gnurenga    	| Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
 | Abhishek Mishra @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
@@ -83,3 +83,8 @@ meetup group to his list, create a GitHub issue in this repository.
 | Shivank Gautam @shivank98	| Jaipur      | GirlScript Meetup Group | - |
 | Shivank Gautam @shivank98	| Jaipur      | Docker Jaipur | - |
 | Shivank Gautam @shivank98	| Jaipur      | Facebook Developer Circle | - |
+|  | India | LinuxChix India | http://india.linuxchix.org/ |
+|  | Delhi | PyLadies | https://pyladiesdelhi.github.io/ |
+|  | Bangalore | PyLadies | https://www.pyladies.com/locations/blr/ |
+
+
