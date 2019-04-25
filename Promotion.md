@@ -45,7 +45,6 @@ meetup group to his list, create a GitHub issue in this repository.
 
 | Owner                         | Region   | Group / Institution | URL |
 | ----------------------------- | -------- | ------------------- | --- |
-| Rengaraj @gnurenga    	| Chennai	 | PyLadies - Chennai  | https://meetup.com/pyladieschennai |
 | Rengaraj @gnurenga    	| Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
 | Rengaraj @gnurenga    	| Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
 | Abhishek Mishra @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
@@ -65,6 +64,7 @@ meetup group to his list, create a GitHub issue in this repository.
 | TBD 				| Chennai	  | MIT  | - |
 | TBD 				| Chennai   | AU-KBC | - |
 | Niharika Krishnan @niharikakrishnan | Chennai | SRM   | - |
+| Niharika Krishnan @niharikakrishnan    	| Chennai	 | PyLadies - Chennai  | https://meetup.com/pyladieschennai |
 | Vishal Gupta @py-ranoid	| Chennai | SSN   | - |
 | TBD 	       			| Chennai | Jaya Engineering College | - |
 | TBD 				| Chennai | Raja Lakshmi Engineering College | - |
