@@ -43,8 +43,8 @@ meetup group to his list, create a GitHub issue in this repository.
 
 # Regions and Owners
 
-| Owner                         | Region   | Group / Institution | URL |
-| ----------------------------- | -------- | ------------------- | --- |
+| Owner                         | Region   | Group / Institution | URL | twitter | email |
+| ----------------------------- | -------- | ------------------- | --- | ------- | ----- |
 | Rengaraj @gnurenga    	| Chennai	 | Geek Night Chennai  | https://meetup.com/Chennai-Geek-Night |
 | Rengaraj @gnurenga    	| Chennai	 | IoT Geeks  	       | https://meetup.com/iotgeeks |
 | Abhishek Mishra @abhisekmishragithub | Chennai| Chennaipy	       | https://meetup.com/chennaipy |
@@ -86,5 +86,21 @@ meetup group to his list, create a GitHub issue in this repository.
 |  | India | LinuxChix India | http://india.linuxchix.org/ |
 |  | Delhi | PyLadies | https://pyladiesdelhi.github.io/ |
 |  | Bangalore | PyLadies | https://www.pyladies.com/locations/blr/ |
+|  | Kochi | Pehia Foundation | https://pehia.org | @pehiaorg | hellocalicut@pehia.org |
+|  | Ahmedabad | GDG Ahmedabad | https://t.co/31gPonnfek | @GDGAhmedabad |  |
+|  | Ahmedabad | Women Techmakers Ahmedabad |  | @WTMAhmedabad |  |
+|  | Bangalore | Women who code Bangalore | https://www.womenwhocode.com/bangalore | @WWCodeBangalore |  |
+|  | Chennai | Women who code Chennai |  | @WWCodeChennai |  |
+|  | Delhi | Women who code Delhi |  |  @WWCode_Delhi |  |
+|  | India | AnithaB.org India | ghcindia.anitaborg.org  | @AnitaBorg_India |  |
+|  | Pune | Women who code Pune |  | @WWCodePune |  |
+|  | Sri Lanka | Women Techmakers Sri Lanka | https://www.facebook.com/womentechmakersl/ | @WTMSriLanka |  |
+|  | Sri Lanka | Women Tech-makers of North and East Sri Lanka | https://www.facebook.com/NEWomenTechmakersofSriLanka/ |  |  |
+|  | Singapore | WooTech | https://wootechnology.github.io/Website/ | @WooTechology  |  |
+|  | Singapore | Women who code Singapore | https://www.womenwhocode.com/singapore | @Wwcodesingapore |  |
+|  | Bangladesh | Sukonna | http://www.sukonna.org/contact/ |  | founder@sukonna.org |
+|  | Bangalore | Django Girls Bangalore | https://djangogirls.org/bangalore/ | @DjangoGirlsBLR @kranirudha | bangalore@djangogirls.org |
+|  | Gurgaon | Django Girls Gurgaon | https://djangogirls.org/gurgaon/ | @@GirlsGurgaon | gurgaon@djangogirls.org |
+|  | Pune | Django Girls Pune | https://djangogirls.org/pune/ | @djangogirlspune  | pune@djangogirls.org |
 
 
