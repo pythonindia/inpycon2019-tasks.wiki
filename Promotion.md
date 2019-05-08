@@ -102,5 +102,8 @@ meetup group to his list, create a GitHub issue in this repository.
 |  | Bangalore | Django Girls Bangalore | https://djangogirls.org/bangalore/ | @DjangoGirlsBLR @kranirudha | bangalore@djangogirls.org |
 |  | Gurgaon | Django Girls Gurgaon | https://djangogirls.org/gurgaon/ | @@GirlsGurgaon | gurgaon@djangogirls.org |
 |  | Pune | Django Girls Pune | https://djangogirls.org/pune/ | @djangogirlspune  | pune@djangogirls.org |
+|  | Allahabad | Django Girls Allahabad | |  | Pune | Django Girls Pune | https://djangogirls.org/pune/ |  | allahabad@djangogirls.org |
+|  | Mumbai | Django Girls Mumbai | https://djangogirls.org/mumbai1/ |   | mumbai@djangogirls.org |
+|  | Nagpur | Django Girls Nagpur | https://djangogirls.org/nagpur/ | @djangongp  | nagpur@djangogirls.org |
 
 
