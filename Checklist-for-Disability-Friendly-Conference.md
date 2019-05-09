@@ -52,8 +52,9 @@
 
 - [ ] Gather information on local emergency doctors, hospital facilities
 
+## Hotel Accessibility
 
-
+- [] If we have registrations, we will recommend places of stay that are wheelchair accessible and have braille room numbers.
 
 ## During Session/Conference
 
@@ -68,6 +69,10 @@
 - [ ] volunteers to help with slide advancement
 
 - [ ] If there is any video displayed, kindly ensure presence of Closed Captions. (CC).
+
+- [ ] Test LiveTranscribe as an option for live subtitling. Failing which we will try to have Sign language interpreters for persons with hearing impairments.
+
+- [ ] Try to provision/rent closed loop system that directly connect to the audio system.
 
 ## Volunteers
 
