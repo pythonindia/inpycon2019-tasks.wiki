@@ -1,3 +1,20 @@
+## Meeting Minutes 09-05-2019
+
+* We need to post all meetup groups about CFP workshop 
+by before end of next week
+* Events calendar update is in progress - Abhishek
+* Dheeraj is actively posting meetup groups 
+which has telegram and whats app group.
+* Vijay will followup mailing list description update
+* Rengaraj Will followup LinkedIn usergroup 
+description update
+* Dhanya Abirami suggested to send notification to 
+Placement Cell once the ticket is open
+* Vijay Asked dhany Abirami to submit a talk proposal
+* Once the post on meetup group is done Vijay asked us
+to mark that in CFP workshop announcement issue.
+
+
 ## Meeting Minutes 02-05-2019
 
 * We were discussing on following up the contacts
