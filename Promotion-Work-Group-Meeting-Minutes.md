@@ -1,4 +1,51 @@
+## Meeting Minutes 02-05-2019
 
+* We were discussing on following up the contacts
+got from paypal and pysangamam conference
+
+* Rajkumar contacted Government college Theni, for now
+they are busy in counselling activities.
+
+* He will also be visiting Coimbatore and follow up with kovaipy
+* All the college students are vacation
+* We will be promoting poster cfp among students.
+
+## Action Items
+
+* Following Companies should be reached by Rengaraj
+
+1. Fresh Works
+2. Pay Pal
+3. Comcast
+4. Cube Cinemas
+5. Bank of America
+6. Thought works
+7. Valeo
+8. Orange Scape.
+
+
+* Following colleges should be reached by Rengaraj
+1. CEG
+2. Chennai Mathematical Institute
+3. PSG
+4. TCE 
+
+* Requesting to create events in following meetup groups
+
+1. BangPypers
+2. KovaiPy
+3. HydPY
+4. DelhiPy
+
+* Creating Events in Chennaipy Meetup Group
+* Creating a Event on Landing PAge of Chennaipy Website.
+
+* Collecting Global usergroup mailing list from Python mailman.org
+* Posting mail merge event notification to all mailing list
+
+* Adding calendar events on python.org by  Abhishek - in progress
+* Changing mailing list description by Vijay - in progress
+* Changing LinkedIn usergroup description by Rengaraj - in progress
 ##  Meeting Minutes 28-04-2019
 
 * Rajkumar went to NIT and spoke with 10 to 15 People about the conference.
