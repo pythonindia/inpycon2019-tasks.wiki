@@ -1,6 +1,6 @@
 # May 13, 2019
 
-Attendees: Rengaraj, Senthil, Vijay Kumar
+Attendees: Rengaraj, Senthil, Vijay Kumar, Narendran, Siva
 
   * Updates from sponsorship workgroup meeting.
   * Task to be created: rules and regulation for manning stalls.
