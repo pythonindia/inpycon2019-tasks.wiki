@@ -77,7 +77,7 @@ meetup group to his list, create a GitHub issue in this repository.
 | Dhanya Abhirami @Dhanya-Abhirami | Vellore     | VIT	    | - |
 | Dhanya Abhirami @Dhanya-Abhirami | Vellore     | ACM VIT Chapter | https://acmvit.in |
 | TBD 	 	  		| Kanchipuram | IIITDM     | - |
-| Santhoshkumar Kotteeswaran @aaronstone007 | Bengaluru   | BangPypers | https://meetup.com/BangPypers |
+| Abhiram R @abhiramr  | Bengaluru   | Bangpypers | https://bangalore.python.org.in/| @abhicantdraw||
 | TBD  			        | Hyderabad   | HydPy	    | https://www.meetup.com/hydpy |
 | Shivank Gautam @shivank98	| Jaipur      | PyJaipur   | http://meetup.com/pyjaipur |
 | Shivank Gautam @shivank98	| Jaipur      | GirlScript Meetup Group | - |
