@@ -61,7 +61,7 @@ Attendees: Rengaraj, Senthil, Vijay Kumar, Siva, Sharmila, Abishek Yadav
   * We will be opening tickets on 1st July, getting connected to
     various groups / companies before that is criticial.
 
-# May 13, 2019
+## May 13, 2019
 
 Attendees: Rengaraj, Senthil, Vijay Kumar, Narendran, Siva
 
