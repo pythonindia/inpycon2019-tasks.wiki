@@ -1,3 +1,6 @@
+Live Tracker: 
+[Google Spreadsheet](https://docs.google.com/spreadsheets/d/1nyvpg9kVGnLCZ4m1pYMIXp7-1qKzfIvyYdJNul-4MGA/edit?usp=sharing)
+
 This page is a list of people who are participating in the promotion workgroup to promote PyCon India 2019 in local usergroups, meetup groups, companies, colleges and institutions across India.
 
 # Region-wise Owners
