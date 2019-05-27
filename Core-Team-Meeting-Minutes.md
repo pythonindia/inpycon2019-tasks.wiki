@@ -1,3 +1,40 @@
+## May 27, 2019
+Attendees: Rengaraj, Sharmila, Vijay Kumar, Ram, Gokul, Siva
+
+Discussed about activities to be completed before the tickets are opened.
+
+Diversity
+- Child Care
+- Kids Workshop
+- Code of Conduct
+- Accessibility Statement
+- Convince my Boss
+
+CFP
+- CFP for Posters
+- More reliable volunteers for CFP cleanup
+
+Website
+- Make tickets table was not responsive
+- FAQ page for the website
+- Map links to the location
+- Reaching the venue
+- Article cheap stay options near the venue
+- Local attractions in Chennai https://cz.pycon.org/2018/about/prague/
+
+Sponsorship
+- Special discount code for OYO - Ram, Gokul
+- Special discount code for Uber / Ola - Gokul
+
+Stay Options
+- Cheap stay option Rs. 300 per day
+- Stay option in Mylapore Rs. 400 per day - Gokul
+- Chellamal Women's College -
+- Guru Nanak College -
+- SRM Easwari -
+- Share hostel room, with other students - 
+
+
 ## May 20, 2019
 
 Attendees: Rengaraj, Senthil, Vijay Kumar, Siva, Sharmila, Abishek Yadav
