@@ -6,6 +6,6 @@ Here are some quick links:
 
   1. Call for talk proposals is open. Proposals can be submitted at https://in.pycon.org/cfp/2019/proposals/
   2. Call for workshop proposals is open. Proposals can be submitted at https://in.pycon.org/cfp/workshops-2019/proposals/
-  3. Tickets will open on June 1.
+  3. Tickets will open on June 3.
   4. Subscribe for announcements at https://in.pycon.org/
 
