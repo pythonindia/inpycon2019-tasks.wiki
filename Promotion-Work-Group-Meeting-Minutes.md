@@ -1,3 +1,18 @@
+## Meeting Minutes
+Attendees: Arunram, Rajkumar, Aditi, Sharmila, Abhishek Misra, Rajkumar, Rengaraj, Vijaykumar
+Rajkumar
+  - Created a presentation for promotion
+  - He will be sending a pull request so that we can make use of it
+  
+Vijay
+  - We have created a spread sheet to establish contacts across region
+  - The point is we will search for institution and groups in that particular
+  region and add the contact details in the spread sheet
+  - Owner belongs to that Institution will post announcement to them
+  - We will have column to track the last sent announcement in order to avoid duplicate
+  - Vijay insisted to sent announcement in order (i.e we should not send work shop CFP open before sending conference CFP)
+  - Since ticket is going to open in June 3 we need to reach colleges to make more students particitpation
+  - We are planning to sell 600 tickets around chennai and 600 from other parts of India
 ## Meeting Minutes 16-05-2019
 
 Rajkumar
