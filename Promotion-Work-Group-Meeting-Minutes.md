@@ -1,3 +1,31 @@
+## Meeting Minutes 16-05-2019
+
+Rajkumar
+ - He is conducting a python workshop at Government Engineering college Theni
+ - He is planing to create separate ppt for promoting the conference along with
+ the workshop
+ - He is also reaching IIM and IIIT Trichy for promotion.
+ 
+Sharmila
+ - Suggested to post a form in mailing list and ask for people to suggest speakers
+ 
+Aditi and Pavithra
+ - They were suggesting to post frequent tweet on social media to reach more people.
+ - The idea is to post conference related update at least weekly basis.
+
+Vijaykumar
+ - Suggested to 4 or 5 people divide the mailing list and take responsibility on
+ posting on the mailing list and update the task, Since we are not posting
+ actively on mailing list.
+ - Also he suggested to get help or Idea  from people in  InPyCon Mailing list.
+ 
+ Action Items:
+ 
+ * Github Issue will be created for posting of suggested speaker - Sharmila
+ * Github Issue will be created for Posting the reminder for various timelines
+ of conference like, CFP close date, ticket opening date, Poster closing date etc  - Aditi
+ * Github issue will be created for regular post on twitter
+
 ## Meeting Minutes 09-05-2019
 
 * We need to post all meetup groups about CFP workshop 
