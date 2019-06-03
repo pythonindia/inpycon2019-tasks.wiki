@@ -15,3 +15,6 @@ Here are ways to engage with other conference attendees:
   * Trigger discussions, and get connected with like minded folks, by presenting a poster. Submit your poster proposal at https://in.pycon.org/cfp/posters-2019/proposals/
 
 For more details about the event please visit https://in.pycon.org/
+
+Regards,
+{Your Name}
