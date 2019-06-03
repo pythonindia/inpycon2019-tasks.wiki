@@ -17,4 +17,5 @@ Here are ways to engage with other conference attendees:
 For more details about the event please visit https://in.pycon.org/
 
 Regards,
+
 {Your Name}
