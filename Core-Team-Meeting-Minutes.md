@@ -1,3 +1,14 @@
+## June 3, 2019
+Attendees: Rengaraj, Sharmila, Vijay Kumar, Ram, Gokul, Abishek Yadav, Senthil
+
+  * Discussed about red flags for the event:
+    - Promotion needs to push, once the regular tickets open
+    - No. of proposals is not sufficient, need to ping meetup group organizers for speakers
+    - Mechanisms for improving talk quality was discussed
+    - Need to respond to queries on Twitter, regarding ticketing
+  * Issues with the ticketing system was discussed, Gokul is taking them up.
+  * Senthil provided an update on the sponsorship status.
+
 ## May 27, 2019
 Attendees: Rengaraj, Sharmila, Vijay Kumar, Ram, Gokul, Siva
 
