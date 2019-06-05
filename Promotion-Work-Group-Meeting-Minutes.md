@@ -1,5 +1,14 @@
-## Meeting Minutes
-Attendees: Arunram, Rajkumar, Aditi, Sharmila, Abhishek Misra, Rajkumar, Rengaraj, Vijaykumar
+## Meeting Minutes 04-06-2019
+Attendees: Rajkumar, Aditi, Abhishek Misra, Vijay Kumar
+
+- OYO Rooms Discount Code
+- Article for stay options in Chennai
+- Poster CFP was discussed
+- Update promotion spreadsheet with contact details
+
+## Meeting Minutes 28-05-2019
+
+Attendees: Arunram, Rajkumar, Aditi, Sharmila, Abhishek Misra, Rengaraj, Vijaykumar
 Rajkumar
   - Created a presentation for promotion
   - He will be sending a pull request so that we can make use of it
