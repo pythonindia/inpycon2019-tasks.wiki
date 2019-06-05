@@ -2,6 +2,8 @@ Here is a possible introductory mail for PyCon India. We will update this as and
 
 Hi {Name},
 
+{Add-Your-Context-Here}
+
 PyCon India is India's premier conference on using and developing the Python programming language. This year, the conference is happening in Chennai, on October 12 - 15, 2019. About 1200 Pythonistas from all over India are expected to participate in the event. The event will consist of 4 keynotes, 36+ talks, 6+ workshops, a poster session, lightning talks, and more.
 
 Tickets for PyCon India 2019 are now live. You can purchase them at https://in.pycon.org/ 
