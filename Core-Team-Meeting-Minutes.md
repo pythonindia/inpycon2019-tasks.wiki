@@ -1,3 +1,23 @@
+## June 10, 2019
+Attendees: Rengaraj, Sharmila, Vijay Kumar, Gokul, Abishek Yadav
+
+  * Create mail alias report@in.pycon.org
+    - Sharmila
+    - Kavitha
+    - Shrayas, Sharmila with check with him
+
+  * Purchase new SIM card and setup redirection
+  * Sharmila will respond to Karen Neov
+  * Support for people from i-STEM.
+
+  * No. of proposals that have been reviewed.
+  * Nomination form for CFP reviewers
+  * Complete reviews for the workshops, first.
+
+  * Talk to meetup group organizers, to suggest speakers
+  * Whatsapp group
+  * Focus on promotion of CFP
+
 ## June 3, 2019
 Attendees: Rengaraj, Sharmila, Vijay Kumar, Ram, Gokul, Abishek Yadav, Senthil
 
