@@ -9,6 +9,7 @@ Attendees: Rajkumar, Aditi, Abhishek Misra, Vijay Kumar
 ## Meeting Minutes 28-05-2019
 
 Attendees: Arunram, Rajkumar, Aditi, Sharmila, Abhishek Misra, Rengaraj, Vijaykumar
+
 Rajkumar
   - Created a presentation for promotion
   - He will be sending a pull request so that we can make use of it
