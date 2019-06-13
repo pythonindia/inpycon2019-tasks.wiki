@@ -54,7 +54,6 @@ meetup group to his list, create a GitHub issue in this repository.
 | Abhishek Mishra @abhisekmishragithub | Chennai| Fn+Geeks Chennai    | https://www.meetup.com/geek-meetup-chennai |
 | Abhishek Mishra @abhisekmishragithub | Mumbai| ILUG-BOM    | http://www.ilug-bom.org.in/ |
 | Abhishek Mishra @abhisekmishragithub | Chennai| XMonkeys360	       | https://www.meetup.com/XMonkeys360 |
-| Abhishek Mishra @abhisekmishragithub | Mumbai| PyData Mumbai	       | https://www.meetup.com/PyData-Mumbai |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Chennai | ILUGC	       | http://meetup.com/ilugc |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Bengaluru | GCDC Bangalore | https://www.meetup.com/gcdcblr |
 | Santhoshkumar Kotteeswaran @aaronstone007 | Chennai   | Panimalar Institute of Technology | - |
