@@ -1,5 +1,5 @@
 ## Meeting Minutes 18-06-2019
-Attendees: Abhishek, Aditi, Rajkumar, Rengaraj, Sharmila
+Attendees: Abhishek, Aditi, Rajkumar, Rengaraj, Sharmila, Vijay Kumar
 
   * Poster changes
     - Black and White variant
