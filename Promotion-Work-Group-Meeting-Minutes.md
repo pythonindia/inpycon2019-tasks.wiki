@@ -1,3 +1,23 @@
+## Meeting Minutes 18-06-2019
+Attendees: Abhishek, Aditi, Rajkumar, Rengaraj, Sharmila
+
+  * Poster changes
+    - Black and White variant
+  * App for the conference
+  * Pre-conference engagement
+    - Zulip Chat - Aditi
+  * CFP - 10 day
+  * Meetups
+    - Rootconf
+    - Geeknight - Thoughtworks - Vijay
+    - Makers Tribe - Abishek
+    - Apache Kafka - Rengaraj
+  * International Promotional - Abishek
+    - APAC
+    - Australia
+    - London
+
+
 ## Meeting Minutes 04-06-2019
 Attendees: Rajkumar, Aditi, Abhishek Misra, Vijay Kumar
 
