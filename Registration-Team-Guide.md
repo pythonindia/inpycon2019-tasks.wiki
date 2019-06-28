@@ -1,0 +1,1 @@
+  * Students may provide their current college ID card or a letter from their college, to that effect, if the ID card has not been issued.
