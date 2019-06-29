@@ -1,0 +1,1 @@
+  * Before publishing the videos, contact the speakers, request them to review it before making it public.
