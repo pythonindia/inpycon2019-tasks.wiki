@@ -1,3 +1,38 @@
+## June 24, 2019
+
+ * Currently, how many reviewers? - 7 approx.
+ * Topics not covered
+    - Embedded
+    - ML & AI needs more reviewers
+    - Scientific Computing
+  * Amjith can be included
+  * Nikhil can be included
+  * Workshop Checklist
+    - Outline and time split
+    - Already done before? Specify in the proposal
+    - Hands-on exercises, expicitly
+    - 2 minute pitch video for their workshop
+    - Pre-requisite, needs to specify what people need to know before
+      attending the workshop
+    - Workshops that involve embedded hardware, like Raspberry Pi,
+      need to check if the speaker, can spare a few boards
+  * Rehearsal for the workshop
+  * Update Venue and Logistics
+  * Tickets
+    - Regular Tickets Sold
+    - Late Bird Tickets
+  * Diversity
+    - Contacting Women Organizers
+    - Contacting Individual Women Contributors
+  * Sponsorship
+    - 2 Platinum - Indeed, AQR
+    - 4 Gold - Ericsson, Mad Street Den, Visible Alpha, Jet Brains
+    - 1 Gold in Talks - Amazon
+    - Microsoft, Goibibo, Wells Fargo
+    - 1 of them Platinum, 2 of them Gold
+    - Silver - Frappe Technologies
+    - Associate - Mavenhive
+
 ## June 10, 2019
 Attendees: Rengaraj, Sharmila, Vijay Kumar, Gokul, Abishek Yadav
 
