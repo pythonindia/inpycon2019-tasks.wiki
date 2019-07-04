@@ -1,3 +1,35 @@
+## Meeting Minutes 02-07-2019
+
+Attendees: Abishesk Mishra, Aditi, Rengaraj, Raj Kumar, Sharmila
+
+* Zulip Chat
+  - Short write-up to the mailing list
+* Poster Presentation
+  - Discussed what is a poster?
+  - Repackage - poster presentation - Raj Kumar
+  - Poster presentation looks too serious
+  - And it is also consider second grade
+  - People might not know how to represent it as a poster
+* Poster Proposals From
+  - College Students
+  - School Students
+  - Proposals from PyCon India 2018
+* Alternate Names
+  - Microtalks
+  - Talk Python
+  - Abishek wants just the name Poster presentation
+  - Rengaraj doesn't want to change the name
+  - Aditi thinks changing the name will be confusing
+  - Sharmila - Talk is just too overloaded
+* Accomodation
+  - Chellamal Women's College
+  - Guru Nanak College
+  - Easwari Engg. College
+  - Low Cost Stay Options Blog Articl
+* Reaching Chennai and the Venue
+  - Rengaraj is willing to helpful
+
+
 ## Meeting Minutes 18-06-2019
 Attendees: Abhishek, Aditi, Rajkumar, Rengaraj, Sharmila, Vijay Kumar
 
