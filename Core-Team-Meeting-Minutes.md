@@ -10,11 +10,6 @@ Attendees: Ram, Sharmila, Siva, Vijay Kumar
   * OYO Hotels Discount Coupon
   * ZulipChat is willing to raise the limit
     - Talk to Puneeth and Aditi for Setup
-  * Keynote Speaker:
-    - Victor Stinner dropped
-    - Jake Vanderplas is joinning us
-  * Indian Keynote Speaker:
-    - ASL Devi
   * Venue - existing partition is not working
   * Catering for the event
     - Mark allergens in the food
