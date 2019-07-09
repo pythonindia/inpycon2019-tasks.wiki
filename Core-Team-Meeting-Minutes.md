@@ -1,3 +1,28 @@
+## July 8, 2019
+
+Attendees: Ram, Sharmila, Siva, Vijay Kumar
+
+  * Mobile no. for CoC violation
+  * Diversity + CFP: 44
+  * T-Shirt Design
+  * Reaching the Venue
+  * Budget hotels page
+  * OYO Hotels Discount Coupon
+  * ZulipChat is willing to raise the limit
+    - Talk to Puneeth and Aditi for Setup
+  * Keynote Speaker:
+    - Victor Stinner dropped
+    - Jake Vanderplas is joinning us
+  * Indian Keynote Speaker:
+    - ASL Devi
+  * Venue - existing partition is not working
+  * Catering for the event
+    - Mark allergens in the food
+    - Ensure that people with allergies have something to eat
+  * Tickets for Matt and Ines Montani
+  * Sponsorship - 2 Platinum, 5 Gold, 6 Silver
+    - Logos from all sponsors
+
 ## June 24, 2019
 
  * Currently, how many reviewers? - 7 approx.
