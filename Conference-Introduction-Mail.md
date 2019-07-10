@@ -1,22 +1,27 @@
 Here is a possible introductory mail for PyCon India. We will update this as and more information becomes available.
 
-Hi {Name},
+Hi {Name},<br/>
+This is {Your-Name} from the PyCon India 2019, organizing team. {Add-More-Context-Here}
 
-{Add-Your-Context-Here}
+### PyCon India
 
 PyCon India is India's premier conference on using and developing the Python programming language. This year, the conference is happening in Chennai, on October 12 - 15, 2019. About 1200 Pythonistas from all over India are expected to participate in the event. The event will consist of 4 keynotes, 36+ talks, 6+ workshops, a poster session, lightning talks, and more.
 
-Tickets for PyCon India 2019 are now live. You can purchase them at https://in.pycon.org/ 
+The tickets for the conference is sold out (1200 tickets sold out in a month), but we have tickets reserved for speakers. Tickets for workshops and Devsprints will open shortly.
 
-Here are ways to engage with other conference attendees:
+The CFP for talks and works is also closed now. But call for poster proposals is still open, and it is a great way to participate in the event.
 
-  * Share your ideas, learning and experiences, through a talk. Submit your talk proposal at https://in.pycon.org/cfp/2019/proposals/ Talk CFP closes on 1st July.
+### Poster Presentation
 
-  * Help fellow Pythonistas to ramp up on a topic, through a workshop. Submit your workshop proposal at https://in.pycon.org/cfp/workshops-2019/proposals/ Workshop CFP closes on 1st July.
+Posters are graphical summary of projects or ideas. They are usually presented with an A0 size poster, but any creative ways are always welcome. The poster session provides an opportunity to network with the conference attendees and acts as a starting point for further discussions. While talks generally needs to appeal to a wide section of the community, posters can cover niche topics.
 
-  * Trigger discussions, and get connected with like minded folks, by presenting a poster. Submit your poster proposal at https://in.pycon.org/cfp/posters-2019/proposals/ Poster CFP closes on 1st August.
+PyCon India 2019 will be having a poster presentation session at post lunch, day 1. During the poster presentation session you will be provided with a poster board that can hold an A0 size poster, and a table to place your laptop, for demos. Conference attendees interested in your topic, will stop by, during which you can give them a brief presentation / demo.
 
-For more details about the event, please visit https://in.pycon.org/2019/faq.html
+For more details and to submit a poster, please visit: https://in.pycon.org/cfp/posters-2019/proposals/
 
-Regards, <br/>
-{Your Name}
+For more details about the conference, please visit https://in.pycon.org/
+
+{Call-for-Action}
+
+Regards,<br/>
+{Your-Name}
