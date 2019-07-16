@@ -1,3 +1,21 @@
+## July 15, 2019
+
+Attendees: Siva, Abishek, Rengaraj, Vijay Kumar
+
+  * Add a poster type for Community Posters
+  * Open Devsprint CFP
+  * Extend Poster submission
+    - Deadline 24th August
+    - Selected 15th September
+  * Discussion among the Reviewers, what PyCon India 2019 would be
+    look like.
+  * Clustering of talks
+  * T-Shirt
+    - Logo is not advisable
+    - Let's ask the T-Shirt vendor to evaluate it
+  * Workshop review to be prioritized
+  * Reviewers - Nischal, Amit, Anand C
+
 ## July 8, 2019
 
 Attendees: Ram, Sharmila, Siva, Vijay Kumar
