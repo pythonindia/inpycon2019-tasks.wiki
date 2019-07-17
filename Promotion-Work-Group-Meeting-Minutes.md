@@ -1,3 +1,35 @@
+## Meeting Minutes 16-07-2019 
+
+  * CFP for Devsprints, is open.
+  * Extended deadline for Posters, to 31 August.
+  * Community poster type will be added to the Poster CFP.
+  * Poster Promotion scheduled for Friday.
+  * Announcements for Workshops, will happpen on 1st August.
+
+## Meeting Minutes 09-07-2019
+
+Attendees: Rengaraj, Sharmila, Aditi, Vijay Kumar, Abishek
+  * Usergroups
+    - Community Posters
+    - Tech. Posters
+  * Schools
+    - Atul PyKids
+  * College
+    - MIT
+    - CEG
+    - IITM
+    - IMSc
+    - CMI
+  * Ticket Purchased
+  * IITM Incubation Cell - Aditi
+    - CEO, Tamaswati
+    - Associate Sponsorship
+  * Sponsors
+  * GitHub Projects - Sharmila
+  * Last Year's CFP Proposals for Posters - Abishek Mishra
+  * Extending CFP Poster deadline till end of August
+  * Zulip Chat - Aditi
+
 ## Meeting Minutes 02-07-2019
 
 Attendees: Abishesk Mishra, Aditi, Rengaraj, Raj Kumar, Sharmila
