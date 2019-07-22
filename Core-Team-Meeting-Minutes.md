@@ -1,3 +1,22 @@
+## July 27, 2019
+Attendees: Sharmila, Ram, Senthil, Abishek Yadav, Rengaraj, Vijay Kumar
+
+* Issues with the venue is mostly ironed out.
+* T-Shirt design and material identification in progress.
+* Bag design and material identification in progress.
+* OYO coupon code has been generated and sent to attendees.
+* Poster CFP has been extended till 31st August
+* Devsprint CFP has been opened.
+* CFP Team working towards, every proposal to be reviewed and provided feedback. Workshops done and talks in progresss.
+* CFP review panel, 3 people have been on boarded, more reviewers will be invited shortly.
+* Workshop review closure - 24th July meeting, 27th July shortlist, 1st August final list
+* Platinum, Gold and Silver is closed.
+* Suggested rehearsals to proposers at Chennaipy, Bangpypers, PyLadies Bangalore, PyLadies Chennai, Python Pune
+* Evaluating child care for workshops
+* Zulip group has been created
+* Poster CFP needs to be promoted.
+* Sponsor logo will be shared with website team privately through Dropbox
+
 ## July 15, 2019
 
 Attendees: Siva, Abishek, Rengaraj, Vijay Kumar
