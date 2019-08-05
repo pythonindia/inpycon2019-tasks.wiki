@@ -28,8 +28,21 @@ These hotels are within 5km from the CTC venue.
 
 ## Conference + Workshops, Midway Between CTC and IITMRP 
 
-TBD
+* OYO Room Guindy Chennai Stays - https://www.oyorooms.com/36711-oyo-rooms-oyo-14404-guindy-chennai-stays-chennai/
 
 ## Devsprints / Workshops Only, Near IITMRP Venue
 
-TBD
+* Life Style Residences - https://www.oyorooms.com/1043-premium-oyo-26381-lifestyle-residences-saver-chennai/
+* City Manor - https://www.oyorooms.com/38672-oyo-rooms-oyo-15963-city-manor-chennai/
+* OYO 6375 Perungudi - https://www.oyorooms.com/10619-oyo-rooms-oyo-6375-perungudi-chennai/
+* OYO Sai Ramesh Apartment - https://www.oyorooms.com/14455-oyo-rooms-oyo-8973-sai-ramesh-apartments-chennai/
+* OYO Sri Sai In Saver - https://www.oyorooms.com/59729-oyo-rooms-oyo-41227-sri-sai-inn-saver-chennai/
+* Hotel Opera Residency - https://www.oyorooms.com/3343-premium-oyo-2443-hotel-opera-residency-saver-chennai/
+* Orchid Serenity - https://www.oyorooms.com/45999-flagship-oyo-flagship-23676-orchid-serenity-chennai/
+* OYO Homes - https://www.oyorooms.com/75148-oyoxdesign-oyo-home-46549-velachery-6-chennai/
+* Galaxy Manor - https://www.oyorooms.com/2011-oyo-rooms-oyo-1602-galaxy-manor-chennai/
+* OYO Agani Residency - https://www.oyorooms.com/14202-oyo-rooms-oyo-8629-agani-residency-chennai/
+* Cozy Sudio - https://www.oyorooms.com/73962-oyoxdesign-oyo-home-45611-cozy-sudio-perungudi-chennai/
+* Nestle Inn - https://www.oyorooms.com/57637-oyo-rooms-oyo-39352-nestle-inn-chennai/
+* Stay Easy Spm Suite - https://www.oyorooms.com/56587-premium-oyo-37832-stay-easy-spm-suite-chennai/
+* Akash Inn - https://www.oyorooms.com/39541-oyo-rooms-oyo-16596-akash-inn-elite-saver-chennai/
