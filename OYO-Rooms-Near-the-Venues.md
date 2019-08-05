@@ -1,3 +1,7 @@
+## For Conference Days, Near the CTC Venue
+
+These hotels are within 5km from the CTC venue.
+
 * OYO 7722 Sorgam Serviced Apartment - https://www.oyorooms.com/12911-oyo-rooms-oyo-7722-sorgam-serviced-apartments-chennai/
 * OYO 8679 Akash park - https://www.oyorooms.com/14289-oyo-rooms-oyo-8679-akash-park-chennai/
 * OYO 29267 Hotel Akash Inn - https://www.oyorooms.com/50283-oyo-rooms-oyo-29267-hotel-akash-inn-chennai/
@@ -14,3 +18,4 @@
 * OYO 36657 Amma Vilas Saver - https://www.oyorooms.com/55136-oyo-rooms-oyo-36657-amma-vilas-saver-chennai/
 * OYO 44946 Home Cozy Stay - https://www.oyorooms.com/62713-oyoxdesign-oyo-home-44946-cozy-stay-chennai-airport-chennai/
 * OYO 229656 Sorgam Residency - https://www.oyorooms.com/50670-oyo-rooms-oyo-29656-sorgam-residency-chennai/
+
