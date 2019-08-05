@@ -1,4 +1,4 @@
-Our accommodation parter OYO Rooms, has provided a discount code for PyCon India attendees:
+Our accommodation partner OYO Rooms, has provided a discount code for PyCon India attendees:
 
 * Coupon Code : OYOPYCON30 
 * Valid till August 31st
