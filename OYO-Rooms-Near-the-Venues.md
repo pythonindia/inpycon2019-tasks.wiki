@@ -1,4 +1,4 @@
-## For Conference Days, Near the CTC Venue
+## Conference Only, Near the CTC Venue
 
 These hotels are within 5km from the CTC venue.
 
@@ -19,3 +19,10 @@ These hotels are within 5km from the CTC venue.
 * OYO 44946 Home Cozy Stay - https://www.oyorooms.com/62713-oyoxdesign-oyo-home-44946-cozy-stay-chennai-airport-chennai/
 * OYO 229656 Sorgam Residency - https://www.oyorooms.com/50670-oyo-rooms-oyo-29656-sorgam-residency-chennai/
 
+## Conference + Workshops, Midway Between CTC and IITMRP 
+
+TBD
+
+## Devsprints / Workshops Only, Near IITMRP Venue
+
+TBD
