@@ -1,3 +1,10 @@
+Our accommodation parter OYO Rooms, has provided a discount code for PyCon India attendees:
+
+​  * Coupon Code : OYOPYCON30 
+  * Valid till August 31st
+
+Please find the list of hotels near the venues, below. This list is provided with the hope it will be helpful. Please do your own research to assess the hotel before booking the accommodation.
+
 ## Conference Only, Near the CTC Venue
 
 These hotels are within 5km from the CTC venue.
