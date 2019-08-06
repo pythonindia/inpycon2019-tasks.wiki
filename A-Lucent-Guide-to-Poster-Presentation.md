@@ -1,7 +1,5 @@
 Hello Pythonistas, in this blog, we will discuss about posters and walk you through the process of making a great poster presentation at PyCon India 2019.
 
-> Announcement: Did you miss to buy the conference tickets? Do not worry! Poster Presentation is an opportunity that can white-glove you to the conference. Submit a Poster Presentation proposal and get special access to our Early bird tickets for PyCon India 2019! Yes, you heard it right!
-
 ### What is a Poster?
 
 Posters are graphical summary of projects or ideas. They are usually presented with an A0 size poster, but any creative ways are always welcome. The poster session provides an opportunity to network with the conference attendees and acts as a starting point for further discussions. While talks generally need to appeal to a wide section of the community, posters can cover niche topics.
@@ -43,6 +41,8 @@ reach the venue 45 minutes in advance so that you can set up your poster and get
 What next? Unleash the presenter in you!
 
 ### See you at PyCon India 2019!
+
+> If you had missed to buy the conference tickets, no worries. Once your proposal is selected by our Review Panel, you can contact us to get the speaker ticket. This will cover two days of PyCon India (12th and 13th October 2019).
 
 ***
 
