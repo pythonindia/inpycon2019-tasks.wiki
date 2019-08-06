@@ -1,3 +1,14 @@
+## Meeting Minutes 06-08-2019
+
+* Conducting workshop in colleges
+* We should send poster	promotion mails	to remaining contacts
+* Poster Presentation blog article will	be done	by Rajkumar
+* Poster for workshop promotion, Abhishek will find a volunteer to design posters
+* Pyladies zulip form -	Sharmila
+* Merge	mail ids of people who purchased tickets to inpycon-announce mailing list
+to avoid multiple mails 
+* Reaching the venue article needs to fixed - Rengaraj
+
 ## Meeting Minutes 16-07-2019 
 
   * CFP for Devsprints, is open.
