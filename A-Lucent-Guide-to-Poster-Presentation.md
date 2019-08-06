@@ -27,11 +27,12 @@ You can refer to the following real poster presentation proposals for inspiratio
 * [PyCon US 2019](https://us.pycon.org/2019/schedule/posters/list/)
 
 ### Submit your proposal:
-Now, submit your proposal at https://in.pycon.org/cfp/posters-2019/proposals/ 
-Last date for submission is 31 August 2019
+Now, submit your proposal at https://in.pycon.org/cfp/posters-2019/proposals/. 
+
+Last date for submission is **31 August 2019**
 
 ### Practice:
-Once you have submitted the proposal, you have time till 11 October 2019 to practice. Get your poster ready and improvise your micro talk. You may even improve your posters. Don't slog but iterate for betterment.
+Once you have submitted the proposal, you have time till 11 October 2019 to practice. Get your poster ready and improvise your micro talk. You may even improve your poster. Don't slog but iterate for betterment.
 
 ### On 12 October 2019, 
 reach the venue 45 minutes in advance so that you can set up your poster and get comfortable at the venue.
