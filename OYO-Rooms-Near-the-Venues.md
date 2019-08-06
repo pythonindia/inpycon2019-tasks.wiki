@@ -25,10 +25,16 @@ These hotels are within 5km from the CTC venue.
 * OYO 36657 Amma Vilas Saver - https://www.oyorooms.com/55136-oyo-rooms-oyo-36657-amma-vilas-saver-chennai/
 * OYO 44946 Home Cozy Stay - https://www.oyorooms.com/62713-oyoxdesign-oyo-home-44946-cozy-stay-chennai-airport-chennai/
 * OYO 229656 Sorgam Residency - https://www.oyorooms.com/50670-oyo-rooms-oyo-29656-sorgam-residency-chennai/
+* Enter residency - https://www.oyorooms.com/75848-oyo-rooms-oyo-47038-enter-residency-chennai/
+* SKY Pix - https://www.oyorooms.com/37694-premium-oyo-15148-sky-pix-chennai/
+* Green Top - https://www.oyorooms.com/5075-oyo-rooms-oyo-3417-green-top-apartment-chennai/
+* Heritage Residency - https://www.oyorooms.com/14036-oyo-rooms-oyo-8508-heritage-residency-chennai/
 
 ## Conference + Workshops, Midway Between CTC and IITMRP 
 
 * OYO Room Guindy Chennai Stays - https://www.oyorooms.com/36711-oyo-rooms-oyo-14404-guindy-chennai-stays-chennai/
+* Purple Tree - https://www.oyorooms.com/60600-capital-o-capital-o-42095-purpletree-place-beebiz-deluxe-chennai/
+* Raahat Inn - https://www.oyorooms.com/55817-capital-o-capital-o-37252-raahat-inn-chennai/
 
 ## Devsprints / Workshops Only, Near IITMRP Venue
 
@@ -46,3 +52,5 @@ These hotels are within 5km from the CTC venue.
 * Nestle Inn - https://www.oyorooms.com/57637-oyo-rooms-oyo-39352-nestle-inn-chennai/
 * Stay Easy Spm Suite - https://www.oyorooms.com/56587-premium-oyo-37832-stay-easy-spm-suite-chennai/
 * Akash Inn - https://www.oyorooms.com/39541-oyo-rooms-oyo-16596-akash-inn-elite-saver-chennai/
+* Agani Resodency - https://www.oyorooms.com/14202-oyo-rooms-oyo-8629-agani-residency-chennai/
+* Esthell - https://www.oyorooms.com/46182-collection-o-collection-o-30035-esthell-near-malar-hospital-chennai/
