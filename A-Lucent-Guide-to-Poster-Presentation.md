@@ -26,6 +26,16 @@ You can refer to the following real poster presentation proposals for inspiratio
 * [PySangamam 2018](https://pysangamam.org/blog/2018/08/29/announcing-selected-posters/)
 * [PyCon US 2019](https://us.pycon.org/2019/schedule/posters/list/)
 
+***
+Poster Presentation at PySangamam 2018:
+
+![](https://user-images.githubusercontent.com/4427534/62597414-a2454580-b903-11e9-9915-b40b32cb1f6c.JPG)
+
+![](https://user-images.githubusercontent.com/4427534/62597446-b9843300-b903-11e9-94a6-d0569aef7ad5.JPG)
+
+![](https://user-images.githubusercontent.com/4427534/62597485-d3be1100-b903-11e9-8238-81ba734247ca.JPG)
+***
+
 ### Submit your proposal:
 Now, submit your proposal at https://in.pycon.org/cfp/posters-2019/proposals/. 
 
