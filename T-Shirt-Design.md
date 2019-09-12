@@ -166,3 +166,159 @@ Pyleads!
 ````
 PyShots!
 ````
+
+````
+Has it bite you too?
+or Get bitten by Python
+````
+
+````
+Technology meets innovation
+````
+
+````
+GeekHub
+````
+
+````
+Py & I
+````
+
+````
+I 
+♥️
+ Py
+````
+
+````
+I 
+🤍
+ PyCon
+````
+
+````
+python geeks meet
+````
+
+````
+Now is better than Never !!!
+````
+
+````
+All Day Python
+````
+
+````
+Simply Python
+`````
+
+````
+India meets Python
+````
+
+````
+"Lets build something Useful"
+````
+
+````
+#PyChill
+````
+
+````
+PY4U&ME
+````
+
+````
+Python Rocks!!!
+````
+
+````
+Pycon India 2019 connects!!!
+````
+
+````
+For the Community, by the Community 
+♥️
+````
+
+````
+PyCon - Where everyone can become a pythonista !!
+````
+
+````
+Python lovers watering hole #PyconIndia
+````
+
+````
+Where the semicolon fades away 
+❤️
+````
+
+````
+Life of Py
+````
+
+````
+lets indent
+````
+
+````
+Be http://hap.py
+````
+
+````
+pycon2019 - friendly, dynamic and empowering. (just like the language)
+````
+
+````
+#HighOnPy
+````
+
+````
+Python : oh! I can't find the '{' . @pyconindia
+````
+
+````
+Life is short
+Use Python 
+😉
+,
+Attend PyCon
+````
+
+````
+Attend PyCon and Let's be an ICON
+````
+
+````
+caption is #dowithpython
+````
+
+````
+Python powered
+````
+
+````
+Python and Proud
+````
+
+````
+Let's indent
+````
+
+````
+Life of py
+````
+
+````
+Let's get high on Python!
+#PyConIndia2019 #Python #PyCon #PyLove
+````
+
+````
+"Zen of Python"
+````
+
+````
+Python the goto language
+````
