@@ -39,3 +39,20 @@ Sep 5 2019
 * Mentoring badges -  Niharika & Vishaka
 
 * Accessible content for visually challenged people - Sharmi
+
+
+Sep 19
+* Minutes of the meeting:
+* Talk to Sunil of i-Stem regarding their needs
+* Talk to Sunil and Jayanthi regarding preferred mode of content delivery. Make accessible content in that mode
+* Keep reaching Supritha for ChildCare
+* Talk to organizing committee for support over ChildCare
+* Email Keynote speakers
+* Make list of mentors. (Niharika already has a list)
+* Check food menu for allergents
+* Guidelines for Speakers
+    * Videos should have subtitles if possible
+    * Spell out content of slides and videos for benefit of people with disabilities
+* Guidelines for Volunteers
+    * Outline of Reporting guide
+    * Reservations at the front for disabled people
