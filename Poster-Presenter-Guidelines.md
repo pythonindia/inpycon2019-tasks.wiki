@@ -23,11 +23,11 @@ India 2019, is available below.
     - A multi-column layout, with a title at the top is the preferred
       layout.
 
-    - An example is shown below http://www.personal.psu.edu/drs18/postershow/images/poster_rough.jpg
+    - An example is available at http://www.personal.psu.edu/drs18/postershow/images/poster_rough.jpg
 
   * Background
-    - We suggest that you use a white background, with dark text on
-      it, to reduce usage of ink, and strain on the planet.
+    - We suggest that you use a dark text on white background, to reduce
+      usage of ink, and the consequent strain on the planet.
 
   * Font Size
     - Please make sure you use the following font sizing, to ensure
