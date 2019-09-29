@@ -21,10 +21,9 @@ India 2019, is available below.
 
   * Layouts
     - A multi-column layout, with a title at the top is the preferred
-      layout. An example is shown below
+      layout.
 
-![Poster Example](http://www.personal.psu.edu/drs18/postershow/images/poster_rough.jpg)
-Image credit: Poster Session Tips by mousejockey@psu.edu, via Penn State
+    - An example is shown below http://www.personal.psu.edu/drs18/postershow/images/poster_rough.jpg
 
   * Background
     - We suggest that you use a white background, with dark text on
