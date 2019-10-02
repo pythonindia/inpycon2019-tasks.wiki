@@ -71,7 +71,7 @@ India 2019, is available below.
 
     - Credit the original source, as indicated by the author.
 
-  * Company Logos
+  * Company Logos (Not applicable to sponsored posters)
     - The intention of the poster is to promote technical discussion
       among the attendees. Please align your poster to this objective.
       
