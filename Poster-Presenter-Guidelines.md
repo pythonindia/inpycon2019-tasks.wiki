@@ -75,8 +75,7 @@ India 2019, is available below.
     - The intention of the poster is to promote technical discussion
       among the attendees. Please align your poster to this objective.
       
-    - Please do not use the poster to promote any commercial
-      organizations in your poster. Please avoid using the logo of any
+    - Please avoid using the logo of any
       commercial organization that you work for.
 
     - You can distribute your visiting card offline, though.
