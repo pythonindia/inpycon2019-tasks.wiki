@@ -30,7 +30,7 @@ India 2019, is available below.
       usage of ink, and the consequent strain on the planet.
 
   * Font Size
-    - Please make sure you use the following font sizing, to ensure
+    - Please make sure you use atleast the following font sizing, to ensure
       the readability of the posters from a reasonable viewing
       distance.
     - Poster Title Font: 85pt
