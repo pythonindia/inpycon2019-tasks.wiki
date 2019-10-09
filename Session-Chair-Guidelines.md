@@ -7,4 +7,5 @@ The role of the session chair is listed below:
      - Ensure that any rude questions are filtered out.
      - Attendees will be given papers (during registration) to write down their question, and this will be submitted to the session chair. The session chair will approve the question, and the attendee can take a seat in the front row, and wait for their turn to ask the question.
    * Ensure that the speakers have tested their laptop with the projector / LED wall.
-   * Ensure that the speaker is available before their talk, in the hall. 
+   * Ensure that the speaker is available before their talk, in the hall.
+   * Get the speaker to sign the consent form for talk recording.
