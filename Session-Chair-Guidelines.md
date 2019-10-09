@@ -9,3 +9,4 @@ The role of the session chair is listed below:
    * Ensure that the speakers have tested their laptop with the projector / LED wall.
    * Ensure that the speaker is available before their talk, in the hall.
    * Get the speaker to sign the consent form for talk recording.
+   * Ensure that you have copy of the slides as a backup for the speaker, in-case something goes wrong with the speaker's laptop.
