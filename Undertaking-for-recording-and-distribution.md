@@ -4,7 +4,7 @@ By submitting your talk proposal, or by signing up to give a lightning talk, you
 
 You agree to the following legalese, which certifies that you are the author of your presentation (or otherwise allowed to present it at PyCon), and which allows PyCon India 1) to perform the necessary audio and video editing needed to prepare your presentation, and 2) to distribute the recordings to other people, including on YouTube, or video sites. It also allows other people to watch the recordings.
 
-Legalese:
+### Legalese:
 
 I certify that I, the Submitter, am authorized to license this proposal
 and its associated presentation (the "User Submission") to the PyCon India
