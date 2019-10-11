@@ -1,12 +1,22 @@
-The role of the session chair is listed below:
+The session chair would be the person who is responsible for smooth movement
+of all the talks of the conference and hence the conference itself.
 
-   * Introduce the next talk and speaker.
-   * Ensure that the talks are getting recorded.
-   * Ensure that the talks complete on time, as per the schedule. We will be having a timer app for this purpose. The speaker and session chair will be able to see the count down.
-   * Moderate questions to the speaker.
-     - Ensure that any rude questions are filtered out.
-     - Attendees will be given papers (during registration) to write down their question, and this will be submitted to the session chair. The session chair will approve the question, and the attendee can take a seat in the front row, and wait for their turn to ask the question.
-   * Ensure that the speakers have tested their laptop with the projector / LED wall.
-   * Ensure that the speaker is available before their talk, in the hall.
-   * Get the speaker to sign the consent form for talk recording.
-   * Ensure that you have copy of the slides as a backup for the speaker, in-case something goes wrong with the speaker's laptop.
+A session chair's responsibilities are:
+
+- Make the required announcements
+- Make sure that the speaker laptops are connected and tested with the
+  projector
+  - This should be done during the tea break for the morning session talks &
+    the lunch break for the evening session talks
+- Inform the speaker about the timing and point them towards the time keeping
+  TV
+- Inform the central session manager once the talk has started
+- Make sure that the next speaker is in the room when their previous talk is
+  going on
+- Get the consent form signed
+- Manage any CoC violations with the speaker
+  - If anything violating the CoC was spoken, note it down and pass it to the
+    editor
+- Inform the central session manager once the talk has ended
+- Ensure that you have copy of the slides as a backup for the speaker, in-case
+  something goes wrong with the speaker's laptop.
