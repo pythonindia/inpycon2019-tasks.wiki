@@ -54,8 +54,10 @@ access, use, display, and perform the User Submission in a
 non-commercial, private context.
   
   
-  
-  
-Name and Signature:  
+<br/>
+<br/> 
+<br/>
+Signature and Name
 
-(Based on: https://us.pycon.org/2020/speaking/recording/)
+<br/>
+<br/>
