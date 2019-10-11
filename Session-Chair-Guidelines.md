@@ -4,6 +4,13 @@ of all the talks of the conference and hence the conference itself.
 A session chair's responsibilities are:
 
 - Make the required announcements
+  - Lightning talks
+  - Sponsor (impromptu)
+  - Open Spaces
+  - Lunch
+  - Tea
+  - Poster
+  - Other impromptu stuff
 - Make sure that the speaker laptops are connected and tested with the
   projector
   - This should be done during the tea break for the morning session talks &
