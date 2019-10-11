@@ -1,6 +1,6 @@
+### Undertaking for recording and distribution 
 
-
-By submitting your talk proposal, or by signing up to give a lightning talk, you agree to give permission to PyCon India to record, edit, and release audio and/or video of your presentation. 
+By signing up to give a talk or lightening talk at PyCon India 2019, you agree to give permission to PyCon India to record, edit, and release audio and/or video of your presentation. 
 
 You also certify that you are the author of your presentation or otherwise allowed to present it at PyCon India. And this allows PyCon India 1) to perform the necessary audio and video editing needed to prepare your presentation, and 2) to distribute the recordings to other people, including on YouTube, or video sites. It also allows other people to watch the recordings.
 
@@ -53,11 +53,10 @@ Submission distributed by PyCon India a non-exclusive license to
 access, use, display, and perform the User Submission in a
 non-commercial, private context.
   
-  
-<br/>
+<br/> 
 <br/> 
 <br/>
 Signature and Name
 
 <br/>
-<br/>
+
