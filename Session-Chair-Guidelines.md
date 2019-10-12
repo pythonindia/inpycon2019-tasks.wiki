@@ -11,6 +11,7 @@ A session chair's responsibilities are:
   - Tea
   - Poster
   - Other impromptu stuff
+  - WiFi
 - Make sure that the speaker laptops are connected and tested with the
   projector
   - This should be done during the tea break for the morning session talks &
